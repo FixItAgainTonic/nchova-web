@@ -8,6 +8,45 @@
     <description>Aggiornamenti di nchova</description>
     <language>it</language>
     <item>
+      <title>nchova 1.4.4</title>
+      <pubDate>Mon, 30 Nov 2026 13:17:28 +0000</pubDate>
+      <sparkle:version>564</sparkle:version>
+      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="it" sparkle:format="markdown"><![CDATA[- La dettatura non si blocca più quando qualcosa sul Mac tarda a rispondere (il controllo del Vocabolario, l'Accessibilità, il motore vocale): il tasto è subito pronto per la dettatura dopo, e il testo che arriva in ritardo finisce in Cronologia invece di perdersi.
+- In Slack, Claude e nelle altre app fatte con Electron il testo va nel campo del messaggio anche quando passi all'app mentre detti.
+- Le call in Raven si riconoscono come quelle degli altri browser. Un meeting che hai chiesto di trascrivere quando parte la call parte anche se la call è su un sito che Nchova non conosce o davanti c'è un'altra scheda. Se il microfono non registra, Nchova te lo dice e riprova quando cambia l'ingresso.
+- Il Vocabolario impara da più correzioni. Chiudere e riaprire subito Nchova non gli impedisce più di salvare i termini nuovi.
+- Le voci che nomini durante o dopo un meeting tengono la loro impronta, e una voce a cui dai il nome scegliendo una persona dalla lista resta a quella persona.
+- Nella configurazione iniziale, se macOS usa il tasto 🌐, puoi scegliere lì Opzione destra o Comando destro come tasto della dettatura.]]></description>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[- Dictation no longer gets stuck when something on the Mac is slow to answer (the Vocabulary check, Accessibility, the speech engine): the key is ready for the next dictation right away, and text that arrives late goes to History instead of being lost.
+- In Slack, Claude and other apps built with Electron, the text goes into the message field even when you switch to the app while you dictate.
+- Calls in Raven are recognized like those in the other browsers. A meeting you asked Nchova to transcribe when the call begins starts even if the call is on a site Nchova doesn't know or another tab is in front. If the microphone isn't recording, Nchova tells you and tries again when the input changes.
+- The Vocabulary learns from more of your corrections. Quitting and reopening Nchova right away no longer stops it from saving new terms.
+- Voices you name during or after a meeting keep their voiceprint, and a voice you name by picking someone from the list stays with that person.
+- During setup, if macOS uses the 🌐 key, you can pick Right Option or Right Command as the dictation key right there.]]></description>
+      <description xml:lang="fr" sparkle:format="markdown"><![CDATA[- La dictée ne reste plus bloquée quand quelque chose sur le Mac tarde à répondre (la vérification du Vocabulaire, l'Accessibilité, le moteur vocal) : la touche est aussitôt prête pour la dictée suivante, et le texte qui arrive en retard va dans l'Historique au lieu d'être perdu.
+- Dans Slack, Claude et les autres apps faites avec Electron, le texte va dans le champ du message même si vous passez à l'app pendant que vous dictez.
+- Les appels dans Raven sont reconnus comme ceux des autres navigateurs. Une réunion que vous avez demandé de transcrire au début de l'appel démarre même si l'appel est sur un site que Nchova ne connaît pas ou si un autre onglet est devant. Si le micro n'enregistre pas, Nchova vous le dit et réessaie quand l'entrée change.
+- Le Vocabulaire apprend de davantage de vos corrections. Quitter et rouvrir Nchova aussitôt ne l'empêche plus d'enregistrer les nouveaux termes.
+- Les voix que vous nommez pendant ou après une réunion gardent leur empreinte vocale, et une voix nommée en choisissant une personne dans la liste reste à cette personne.
+- Pendant la configuration, si macOS utilise la touche 🌐, vous pouvez choisir là Option de droite ou Commande de droite comme touche de dictée.]]></description>
+      <description xml:lang="de" sparkle:format="markdown"><![CDATA[- Das Diktieren bleibt nicht mehr hängen, wenn etwas auf dem Mac langsam antwortet (die Prüfung des Vokabulars, die Bedienungshilfen, die Spracherkennung): Die Taste ist sofort für das nächste Diktat bereit, und Text, der verspätet ankommt, landet im Verlauf, statt verloren zu gehen.
+- In Slack, Claude und anderen Apps, die mit Electron gebaut sind, landet der Text im Nachrichtenfeld, auch wenn du während des Diktierens zur App wechselst.
+- Calls in Raven werden wie die in anderen Browsern erkannt. Ein Meeting, das Nchova beim Start der Call transkribieren soll, startet auch, wenn die Call auf einer Seite läuft, die Nchova nicht kennt, oder ein anderer Tab vorne ist. Nimmt das Mikrofon nicht auf, sagt Nchova es dir und versucht es erneut, wenn sich die Eingabe ändert.
+- Das Vokabular lernt aus mehr deiner Korrekturen. Wenn du Nchova beendest und gleich wieder öffnest, kann es neue Begriffe trotzdem speichern.
+- Stimmen, die du während oder nach einem Meeting benennst, behalten ihren Stimmabdruck, und eine Stimme, die du benennst, indem du jemanden aus der Liste wählst, bleibt bei dieser Person.
+- Bei der Einrichtung kannst du, wenn macOS die 🌐-Taste belegt, gleich dort die rechte Option- oder Command-Taste als Diktiertaste wählen.]]></description>
+      <description xml:lang="es" sparkle:format="markdown"><![CDATA[- El dictado ya no se queda atascado cuando algo en el Mac tarda en responder (la comprobación del Vocabulario, la Accesibilidad, el motor de voz): la tecla queda lista enseguida para el siguiente dictado, y el texto que llega tarde va al Historial en lugar de perderse.
+- En Slack, Claude y las demás apps hechas con Electron, el texto va al campo del mensaje aunque cambies a la app mientras dictas.
+- Las llamadas en Raven se reconocen como las de los demás navegadores. Una reunión que pediste transcribir cuando empiece la llamada empieza aunque la llamada esté en un sitio que Nchova no conoce o haya otra pestaña delante. Si el micrófono no graba, Nchova te lo dice y vuelve a intentarlo cuando cambia la entrada.
+- El Vocabulario aprende de más correcciones tuyas. Salir de Nchova y volver a abrirla enseguida ya no le impide guardar términos nuevos.
+- Las voces que nombras durante o después de una reunión conservan su huella de voz, y una voz que nombras eligiendo a alguien de la lista se queda con esa persona.
+- Durante la configuración, si macOS usa la tecla 🌐, puedes elegir ahí Opción derecha o Comando derecha como tecla de dictado.]]></description>
+      <enclosure url="https://github.com/FixItAgainTonic/nchova-web/releases/download/v1.4.4/Nchova.dmg" length="24059701" type="application/octet-stream" sparkle:edSignature="8NN2O/Wuv0uZ1pakbzs6YuRPZ1KE4WM+g27A9YGrysDb4RajFy6bj26J8UwVlk32TP36drSXAK71aIcZPztyAA=="/>
+    </item>
+    <item>
       <title>nchova 1.4.3</title>
       <pubDate>Fri, 27 Nov 2026 14:18:05 +0000</pubDate>
       <sparkle:version>462</sparkle:version>
