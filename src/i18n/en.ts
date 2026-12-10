@@ -151,7 +151,7 @@ const en: Dict = {
       ['Voice 1, Voice 2…', 'in the order they first speak, live.'],
       ['Only among the invitees', 'never someone who wasn’t in the meeting. A voice that only looks alike is offered, not named: “maybe Mark?”'],
       ['It learns from you', 'from one-to-one calls and the names you give voices. At the end it asks who the ones it didn’t know were.'],
-      ['They stay on your Mac', 'voiceprints never leave your Mac. Forget anyone, whenever you like.'],
+      ['They stay yours', 'voiceprints stay on your Mac, and reach your other Macs only if you choose. Forget anyone, whenever you like.'],
     ],
     demo: {
       event: 'Product sync',
@@ -279,7 +279,7 @@ const en: Dict = {
   privacy: {
     kicker: 'privacy',
     title: 'No servers of ours. *On purpose.*',
-    lead: 'Audio never leaves your Mac, and neither do voiceprints. Below, in full, everything that does.',
+    lead: 'Audio never leaves your Mac. Below, in full, everything that does.',
     stats: [
       ['0', 'servers of ours'],
       ['0', 'seconds of audio off the Mac'],
@@ -288,13 +288,13 @@ const en: Dict = {
     neverLabel: 'Never leaves your Mac',
     never: [
       ['The audio', 'of every dictation and every meeting.'],
-      ['Voiceprints', 'how nchova knows who is speaking.'],
     ],
     ledgerLabel: 'Leaves your Mac *only* in these cases',
     ledgerCols: ['What', 'Goes to', 'When'],
     ledger: [
       ['Your licence key and your Mac’s name', 'Polar', 'when you activate Pro'],
       ['Your transcripts and notes', 'your iCloud', 'if you turn on sync (Pro)'],
+      ['Voiceprints, how nchova knows who is speaking', 'your iCloud', 'only if you turn on “Include Voices” in sync (Pro)'],
       ['A meeting’s transcript', 'Anthropic or OpenAI', 'only if your Claude Code or Codex writes the notes'],
       ['Meetings, never your dictation', 'your AI assistant', 'only if you connect one'],
     ],
@@ -381,7 +381,7 @@ const en: Dict = {
     sections: [
       ['Who we are', 'nchova is made by {company} (VAT IT{vat}), which is responsible for the data described on this page.'],
       ['This site', 'No cookies, and nothing loaded from anyone else: the fonts are served from here. It counts visits and downloads with Vercel Web Analytics, which tells one visit from another by a code that changes every day and stores no IP address, no cookie, nothing that identifies you. Vercel, which hosts the site, may keep the usual technical logs, such as IP addresses, to run it.'],
-      ['The app', 'nchova has no servers of its own and asks for no account. Audio and voiceprints never leave your Mac. Transcripts and notes stay on the Mac, and go to your own iCloud only if you turn on sync (Pro). To learn from your corrections, nchova rereads the text field around what it just wrote, until you send it or move on, a minute and a half at most. What it reads stays in memory and never leaves the Mac. Of that text it saves only the pairs of corrected words, with the app and the time, the sentence of each suggestion until you answer it, and up to eight sentences it uses as examples. It never reads terminals, password fields or Firefox. To turn it off, uncheck “Learn from my corrections” in Settings › Vocabulary.'],
+      ['The app', 'nchova has no servers of its own and asks for no account. Audio never leaves your Mac. Transcripts and notes stay on the Mac, and go to your own iCloud only if you turn on sync (Pro); voiceprints go there too only if you choose to include them, so your other Macs know the same voices. To learn from your corrections, nchova rereads the text field around what it just wrote, until you send it or move on, a minute and a half at most. What it reads stays in memory and never leaves the Mac. Of that text it saves only the pairs of corrected words, with the app and the time, the sentence of each suggestion until you answer it, and up to eight sentences it uses as examples. It never reads terminals, password fields or Firefox. To turn it off, uncheck “Learn from my corrections” in Settings › Vocabulary.'],
       ['What leaves the Mac', 'For the Pro licence, nchova sends Polar the key and the Mac’s name. If your own Claude Code or Codex writes the notes, the meeting’s transcript goes to Anthropic or OpenAI, under your subscription. If you connect an AI assistant through the MCP server, that assistant reads your meetings (never your dictation). If you turn on iCloud sync (Pro), transcripts and notes go to your own iCloud.'],
       ['What only comes in', 'nchova downloads its models from Hugging Face, once per model, and checks nchova.com for updates. Nothing of yours goes with these requests beyond what any connection carries, such as the IP address.'],
       ['Purchases', 'Pro is sold through Polar, which sells on our behalf (merchant of record): payment, invoice and VAT are handled by Polar, under its own privacy policy.'],

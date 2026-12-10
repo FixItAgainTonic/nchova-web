@@ -156,7 +156,7 @@ const es: Dict = {
       ['Voz 1, Voz 2…', 'en el orden en que hablan por primera vez, en tiempo real.'],
       ['Solo entre los invitados', 'nunca a alguien que no estuviera en la reunión. Una voz que solo se parece se propone, no se nombra: «¿quizá Marcos?»'],
       ['Aprende de ti', 'de las llamadas uno a uno y de los nombres que pones a las voces. Al final te pregunta de quién eran las que no conocía.'],
-      ['Se quedan en tu Mac', 'las huellas de voz nunca salen de tu Mac. Olvida a quien quieras, cuando quieras.'],
+      ['Siguen siendo tuyas', 'las huellas de voz se quedan en tu Mac, y llegan a tus otros Mac solo si tú lo eliges. Olvida a quien quieras, cuando quieras.'],
     ],
     demo: {
       event: 'Reunión de producto',
@@ -284,7 +284,7 @@ const es: Dict = {
   privacy: {
     kicker: 'privacidad',
     title: 'Sin servidores nuestros. *Y es a propósito.*',
-    lead: 'El audio nunca sale de tu Mac, y las huellas de voz tampoco. Aquí abajo, al completo, todo lo que sí sale.',
+    lead: 'El audio nunca sale de tu Mac. Aquí abajo, al completo, todo lo que sí sale.',
     stats: [
       ['0', 'servidores nuestros'],
       ['0', 'segundos de audio fuera del Mac'],
@@ -293,13 +293,13 @@ const es: Dict = {
     neverLabel: 'Nunca sale de tu Mac',
     never: [
       ['El audio', 'de cada dictado y de cada reunión.'],
-      ['Las huellas de voz', 'con las que nchova sabe quién habla.'],
     ],
     ledgerLabel: 'Sale de tu Mac *solo* en estos casos',
     ledgerCols: ['Qué', 'Adónde va', 'Cuándo'],
     ledger: [
       ['Tu clave de licencia y el nombre de tu Mac', 'Polar', 'cuando activas Pro'],
       ['Tus transcripciones y notas', 'tu iCloud', 'si activas la sincronización (Pro)'],
+      ['Las huellas de voz, con las que nchova sabe quién habla', 'tu iCloud', 'solo si activas «Incluir las voces» en la sincronización (Pro)'],
       ['La transcripción de una reunión', 'Anthropic u OpenAI', 'solo si las notas las escribe tu Claude Code o Codex'],
       ['Las reuniones, nunca tus dictados', 'tu asistente de IA', 'solo si conectas uno'],
     ],
@@ -386,7 +386,7 @@ const es: Dict = {
     sections: [
       ['Quiénes somos', 'nchova es obra de {company} (IVA IT{vat}), responsable de los datos que se describen en esta página.'],
       ['Esta web', 'Sin cookies y sin nada cargado desde terceros: las fuentes se sirven desde aquí. Cuenta las visitas y las descargas con Vercel Web Analytics, que distingue una visita de otra mediante un código que cambia cada día y no guarda direcciones IP, cookies ni nada que te identifique. Vercel, que aloja la web, puede conservar los registros técnicos habituales, como las direcciones IP, para hacerla funcionar.'],
-      ['La app', 'nchova no tiene servidores propios y no pide ninguna cuenta. El audio y las huellas de voz nunca salen de tu Mac. Las transcripciones y las notas se quedan en el Mac, y van a tu propio iCloud solo si activas la sincronización (Pro). Para aprender de tus correcciones, nchova vuelve a leer el campo alrededor del texto que acaba de escribir, hasta que lo envías o pasas a otra cosa, como mucho un minuto y medio. Lo que lee se queda en memoria y nunca sale del Mac. De ese texto solo guarda los pares de palabras corregidas, con la app y la hora, la frase de cada sugerencia hasta que respondes, y hasta ocho frases que usa como ejemplos. Nunca lee los terminales, los campos de contraseña ni Firefox. Para apagarlo, desmarca «Aprender de mis correcciones» en Ajustes › Vocabulario.'],
+      ['La app', 'nchova no tiene servidores propios y no pide ninguna cuenta. El audio nunca sale de tu Mac. Las transcripciones y las notas se quedan en el Mac, y van a tu propio iCloud solo si activas la sincronización (Pro); las huellas de voz van solo si eliges incluirlas, para que tus otros Mac reconozcan las mismas voces. Para aprender de tus correcciones, nchova vuelve a leer el campo alrededor del texto que acaba de escribir, hasta que lo envías o pasas a otra cosa, como mucho un minuto y medio. Lo que lee se queda en memoria y nunca sale del Mac. De ese texto solo guarda los pares de palabras corregidas, con la app y la hora, la frase de cada sugerencia hasta que respondes, y hasta ocho frases que usa como ejemplos. Nunca lee los terminales, los campos de contraseña ni Firefox. Para apagarlo, desmarca «Aprender de mis correcciones» en Ajustes › Vocabulario.'],
       ['Qué sale del Mac', 'Para la licencia Pro, nchova envía a Polar la clave y el nombre del Mac. Si las notas las escribe tu propio Claude Code o Codex, la transcripción de la reunión va a Anthropic o a OpenAI, con tu suscripción. Si conectas un asistente de IA mediante el servidor MCP, ese asistente lee tus reuniones (nunca tus dictados). Si activas la sincronización con iCloud (Pro), las transcripciones y las notas van a tu propio iCloud.'],
       ['Lo que solo entra', 'nchova descarga sus modelos de Hugging Face, una vez por modelo, y consulta nchova.com para buscar actualizaciones. Con estas peticiones no viaja nada tuyo, más allá de lo que lleva cualquier conexión, como la dirección IP.'],
       ['Compras', 'Pro se vende a través de Polar, que vende por cuenta nuestra (merchant of record): el pago, la factura y el IVA los gestiona Polar, según su propia política de privacidad.'],

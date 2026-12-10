@@ -153,7 +153,7 @@ const de: Dict = {
       ['Stimme 1, Stimme 2 …', 'in der Reihenfolge, in der sie zum ersten Mal sprechen, live.'],
       ['Nur unter den Eingeladenen', 'nie jemand, der nicht im Meeting war. Eine Stimme, die nur ähnlich klingt, wird vorgeschlagen, nicht benannt: „vielleicht Markus?“'],
       ['Lernt von dir', 'aus Calls zu zweit und aus den Namen, die du Stimmen gibst. Am Ende fragt es, wer die Stimmen waren, die es nicht kannte.'],
-      ['Sie bleiben auf deinem Mac', 'Stimmprofile verlassen deinen Mac nie. Lass nchova vergessen, wen du willst, wann du willst.'],
+      ['Sie bleiben deine', 'Stimmprofile bleiben auf deinem Mac und kommen nur auf deine anderen Macs, wenn du es so willst. Lass nchova vergessen, wen du willst, wann du willst.'],
     ],
     demo: {
       event: 'Produkt-Sync',
@@ -281,7 +281,7 @@ const de: Dict = {
   privacy: {
     kicker: 'datenschutz',
     title: 'Keine Server von uns. *Mit Absicht.*',
-    lead: 'Das Audio verlässt deinen Mac nie, die Stimmprofile auch nicht. Unten steht vollständig alles, was ihn doch verlässt.',
+    lead: 'Das Audio verlässt deinen Mac nie. Unten steht vollständig alles, was ihn doch verlässt.',
     stats: [
       ['0', 'Server von uns'],
       ['0', 'Sekunden Audio außerhalb des Mac'],
@@ -290,13 +290,13 @@ const de: Dict = {
     neverLabel: 'Verlässt deinen Mac nie',
     never: [
       ['Das Audio', 'jedes Diktats und jedes Meetings.'],
-      ['Stimmprofile', 'mit denen nchova erkennt, wer spricht.'],
     ],
     ledgerLabel: 'Verlässt deinen Mac *nur* in diesen Fällen',
     ledgerCols: ['Was', 'Geht an', 'Wann'],
     ledger: [
       ['Dein Lizenzschlüssel und der Name deines Mac', 'Polar', 'wenn du Pro aktivierst'],
       ['Deine Transkripte und Notizen', 'dein iCloud', 'wenn du den Sync einschaltest (Pro)'],
+      ['Stimmprofile, mit denen nchova erkennt, wer spricht', 'dein iCloud', 'nur wenn du im Sync „Stimmen einbeziehen“ einschaltest (Pro)'],
       ['Das Transkript eines Meetings', 'Anthropic oder OpenAI', 'nur wenn dein Claude Code oder Codex die Notizen schreibt'],
       ['Meetings, nie deine Diktate', 'dein KI-Assistent', 'nur wenn du einen verbindest'],
     ],
@@ -383,7 +383,7 @@ const de: Dict = {
     sections: [
       ['Wer wir sind', 'nchova wird von {company} (USt-IdNr. IT{vat}) entwickelt. {company} ist verantwortlich für die Daten, um die es auf dieser Seite geht.'],
       ['Diese Website', 'Keine Cookies, und nichts wird von anderen geladen: Die Schriften kommen von hier. Besuche und Downloads zählt sie mit Vercel Web Analytics, das einen Besuch vom anderen über einen Code unterscheidet, der sich jeden Tag ändert, und weder IP-Adressen noch Cookies noch sonst etwas speichert, das dich identifiziert. Vercel, das die Website hostet, kann die üblichen technischen Logs aufbewahren, etwa IP-Adressen, um sie zu betreiben.'],
-      ['Die App', 'nchova hat keine eigenen Server und verlangt kein Konto. Audio und Stimmprofile verlassen deinen Mac nie. Transkripte und Notizen bleiben auf dem Mac und gehen nur dann in dein eigenes iCloud, wenn du den Sync einschaltest (Pro). Um aus deinen Korrekturen zu lernen, liest nchova das Feld um den Text, den es gerade geschrieben hat, noch einmal, bis du ihn abschickst oder weitermachst, höchstens anderthalb Minuten. Was es liest, bleibt im Arbeitsspeicher und verlässt den Mac nie. Von diesem Text speichert es nur die Paare korrigierter Wörter, mit App und Uhrzeit, den Satz zu jedem Vorschlag, bis du darauf antwortest, und bis zu acht Sätze, die es als Beispiele nutzt. Terminals, Passwortfelder und Firefox liest es nie. Zum Ausschalten entferne das Häkchen bei „Aus meinen Korrekturen lernen“ unter Einstellungen › Vokabular.'],
+      ['Die App', 'nchova hat keine eigenen Server und verlangt kein Konto. Das Audio verlässt deinen Mac nie. Transkripte und Notizen bleiben auf dem Mac und gehen nur dann in dein eigenes iCloud, wenn du den Sync einschaltest (Pro); Stimmprofile gehen nur dorthin, wenn du sie einbeziehst, damit deine anderen Macs dieselben Stimmen erkennen. Um aus deinen Korrekturen zu lernen, liest nchova das Feld um den Text, den es gerade geschrieben hat, noch einmal, bis du ihn abschickst oder weitermachst, höchstens anderthalb Minuten. Was es liest, bleibt im Arbeitsspeicher und verlässt den Mac nie. Von diesem Text speichert es nur die Paare korrigierter Wörter, mit App und Uhrzeit, den Satz zu jedem Vorschlag, bis du darauf antwortest, und bis zu acht Sätze, die es als Beispiele nutzt. Terminals, Passwortfelder und Firefox liest es nie. Zum Ausschalten entferne das Häkchen bei „Aus meinen Korrekturen lernen“ unter Einstellungen › Vokabular.'],
       ['Was den Mac verlässt', 'Für die Pro-Lizenz schickt nchova den Schlüssel und den Namen des Mac an Polar. Wenn dein eigenes Claude Code oder Codex die Notizen schreibt, geht das Transkript des Meetings an Anthropic oder OpenAI, im Rahmen deines Abos. Wenn du einen KI-Assistenten über den MCP-Server verbindest, liest dieser Assistent deine Meetings (nie deine Diktate). Wenn du den iCloud-Sync einschaltest (Pro), gehen Transkripte und Notizen in dein eigenes iCloud.'],
       ['Was nur hereinkommt', 'nchova lädt seine Modelle von Hugging Face, einmal pro Modell, und fragt bei nchova.com nach Updates. Mit diesen Anfragen geht nichts von dir mit, außer dem, was jede Verbindung mitbringt, etwa die IP-Adresse.'],
       ['Käufe', 'Pro wird über Polar verkauft, das als Händler im eigenen Namen für uns verkauft (Merchant of Record): Zahlung, Rechnung und Mehrwertsteuer übernimmt Polar, nach seiner eigenen Datenschutzerklärung.'],
