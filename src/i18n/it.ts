@@ -70,7 +70,7 @@ const it = {
       ['Ripensamenti', '«giovedì, anzi no, venerdì» diventa «venerdì», se attivi la pulizia in Impostazioni › Dettatura. Può solo togliere parole, mai aggiungerne.'],
       ['Il tuo vocabolario', 'correggi un nome subito dopo averlo dettato e la volta dopo esce giusto. Oppure aggiungilo tu: «gira» diventa Jira, «Jason» diventa JSON.'],
       ['A mani libere', 'tenendo Fn premi Spazio e lascia: parli fino a dieci minuti, poi un tocco di Fn e il testo arriva. «Ehm» e «uh» restano fuori.'],
-      ['Parakeet', 'il modello vocale di NVIDIA, sul tuo Mac, in {nPro} lingue europee.', 'pro'],
+      ['Parakeet', 'il modello vocale di NVIDIA, sul tuo Mac, in {nAll} lingue europee. Gratis, in ogni piano.'],
     ],
     languages: { title: 'Lingue', free: 'Gratis, in ogni piano' },
     demo: {
@@ -225,8 +225,7 @@ const it = {
       title: 'Chi scrive le note',
       cols: ['Chi', 'Dove', 'Note', 'Il transcript', ''],
       rows: [
-        ['Apple', 'sul Mac, con Apple Intelligence', 'di base', 'resta sul Mac', 'gratis'],
-        ['Qwen3.5 4B', 'sul Mac, 2,7 GB', 'buone', 'resta sul Mac', 'pro'],
+        ['Qwen3.5 4B', 'sul Mac, 2,7 GB', 'buone', 'resta sul Mac', 'gratis'],
         ['Qwen3.5 9B', 'sul Mac, 5,7 GB · 16 GB di RAM', 'le migliori sul Mac', 'resta sul Mac', 'pro'],
         ['Il tuo Claude Code o Codex', 'col tuo abbonamento', 'le migliori, in pochi secondi', 'va al loro cloud', 'pro'],
       ],
@@ -315,8 +314,9 @@ const it = {
       lines: [
         ['Dettatura in ogni app', 'sì'],
         ['Transcript dei meeting', 'sì'],
-        ['Note coi modelli Apple', 'sì'],
-        ['Lingue, coi modelli Apple', '{nFree}'],
+        ['Parakeet, il modello di NVIDIA sul Mac', 'sì'],
+        ['Lingue europee', '{nAll}'],
+        ['Note con Qwen 4B, sul Mac', 'sì'],
         ['Assistenti AI (MCP)', 'sì'],
         ['File audio e video', 'sì'],
         ['Export in Word, PDF, Markdown', 'sì'],
@@ -328,11 +328,9 @@ const it = {
       sub: 'una tantum',
       lines: [
         ['Tutta la versione gratuita', 'sì'],
-        ['Parakeet, il modello di NVIDIA sul Mac', 'sì'],
-        ['Lingue europee, con Parakeet', '{nPro}'],
         ['Le voci degli altri, distinte', 'sì'],
         ['I nomi, riconosciuti dalla voce', 'sì'],
-        ['Note con Qwen, sul Mac', 'sì'],
+        ['Note con Qwen 9B, sul Mac', 'sì'],
         ['Note col tuo Claude Code o Codex', 'sì'],
         ['Meeting su tutti i tuoi Mac, via iCloud', 'sì'],
         ['Mac', 'fino a 3'],
@@ -349,7 +347,7 @@ const it = {
     needs: [
       'macOS 26 o successivo',
       'un Mac con chip Apple',
-      'Apple Intelligence attiva, per le note gratuite e per pulire i ripensamenti',
+      'circa 3,5 GB liberi per i modelli, scaricati una volta sola',
     ],
   },
   faq: {
@@ -361,15 +359,15 @@ const it = {
     more: 'Ecco come',
     items: [
       ['Funziona senza internet?', 'Sì: dettatura e meeting girano sul Mac. La rete serve per scaricare i modelli la prima volta, per gli aggiornamenti e per attivare Pro.'],
-      ['Che lingue capisce?', '{nFree} gratis, coi modelli Apple; con Pro, le {nPro} lingue europee di Parakeet. Quelle che conosce solo Parakeet, come {proOnly}, richiedono Pro. Ne scegli fino a tre e nchova sente da sola quale stai parlando. L’app invece è in italiano, inglese, tedesco, francese e spagnolo.'],
+      ['Che lingue capisce?', '{nAll} lingue europee, con Parakeet, in ogni piano. Ne scegli fino a tre e nchova sente da sola quale stai parlando. L’app invece è in italiano, inglese, tedesco, francese e spagnolo.'],
       ['Devo invitare un bot nella call?', 'No. nchova sente la call dal tuo Mac, come la senti tu. Nella call non entra nessuno.'],
       ['In cosa è diversa da Wispr Flow, Otter o Granola?', 'Quelle app mandano la tua voce nel cloud per trascriverla, e i loro piani a pagamento sono abbonamenti; Otter in più mette un bot nelle tue call. nchova trascrive sul tuo Mac, non entra in nessuna call e fa dettatura, meeting e note in un’app sola: gratis, o 29,99 € una volta per Pro.', 'alternatives/', 'Tutti i confronti'],
       ['Con quali app di videochiamata funziona?', 'Con tutte: Zoom, Meet, Teams, Slack, anche nel browser. Si accorge che un’app sta usando il microfono e ti chiede se trascrivere.'],
       ['Funziona col mio calendario Google o Outlook?', 'Sì, una volta che l’account è sul Mac: nchova legge i calendari che macOS conosce, quindi non accedi mai a Google o Microsoft dentro nchova. Puoi aggiungere l’account solo per il calendario, senza posta né contatti.', 'help/calendar/'],
       ['Dove finiscono le trascrizioni?', 'Sul tuo Mac, e nel tuo iCloud se attivi la sync (Pro), così arrivano sugli altri tuoi Mac. L’audio non lascia mai il Mac.'],
-      ['E dopo i 30 giorni?', 'nchova resta gratis: dettatura, transcript, note coi modelli Apple, assistenti AI ed export. Pro aggiunge Parakeet, le voci, i nomi, le note migliori e la sync fra i tuoi Mac: 29,99 €, una volta sola, fino a 3 Mac.'],
+      ['E dopo i 30 giorni?', 'nchova resta gratis: dettatura e transcript con Parakeet, note con Qwen sul Mac, assistenti AI ed export. Pro aggiunge le voci distinte, i nomi, note migliori e la sync fra i tuoi Mac: 29,99 €, una volta sola, fino a 3 Mac.'],
       ['Come si compra Pro?', 'Dal sito: il pagamento lo gestisce Polar e la chiave di licenza ti arriva per email. Nessun account da creare.'],
-      ['Che Mac serve?', 'Un Mac con chip Apple e macOS 26 o successivo. Per le note gratuite serve Apple Intelligence attiva.'],
+      ['Che Mac serve?', 'Un Mac con chip Apple e macOS 26 o successivo. La prima volta nchova scarica i suoi modelli: circa 480 MB per dettare, 2,7 GB per le note.'],
     ],
   },
   closing: {
@@ -494,7 +492,7 @@ const it = {
     updated: 'Ultimo aggiornamento: 8 ottobre 2026',
     sections: [
       ['Chi vende', 'nchova è fatta da {company} (P.IVA {vat}). Pro si compra tramite Polar, che vende per nostro conto (merchant of record): pagamento, fattura e IVA seguono le condizioni di vendita di Polar.'],
-      ['Gratis', 'nchova si scarica gratis. I primi 30 giorni comprendono tutto quello che c’è in Pro. Poi resta gratuita con i modelli di Apple, per tutto il tempo che vuoi, e niente di quello che hai fatto nel frattempo si perde.'],
+      ['Gratis', 'nchova si scarica gratis. I primi 30 giorni comprendono tutto quello che c’è in Pro. Poi resta gratuita, per tutto il tempo che vuoi, e niente di quello che hai fatto nel frattempo si perde.'],
       ['Pro', 'Pro si compra una volta: 29,99 €, IVA inclusa, nessun abbonamento. È una licenza personale per usare Pro su un massimo di 3 Mac alla volta, senza scadenza. Per spostarla su un altro Mac, disattivala su quello vecchio da Impostazioni › Licenza.'],
       ['Aggiornamenti', 'Tutti gli aggiornamenti sono inclusi, finché nchova ne riceve.'],
       ['Rimborsi', 'Se Pro non fa per te, scrivici entro 14 giorni dall’acquisto e ti rimborsiamo per intero, senza domande. Con il rimborso la licenza finisce.'],

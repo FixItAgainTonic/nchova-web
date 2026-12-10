@@ -16,14 +16,14 @@ const offline: Guide = {
   short: 'Dettatura offline',
   metaTitle: 'Dettatura offline su Mac, in qualsiasi app — nchova',
   description:
-    'Detta in ogni app del Mac senza internet: nchova trasforma la voce in testo sul Mac, col modello di Apple o con Parakeet di NVIDIA. La tua voce resta sul Mac.',
+    'Detta in ogni app del Mac senza internet: nchova trasforma la voce in testo sul Mac, con Parakeet di NVIDIA. La tua voce resta sul Mac.',
   kicker: 'dettatura offline',
   title: 'La dettatura che funziona *col Wi‑Fi spento*.',
   lead: 'nchova trasforma la tua voce in testo sul Mac stesso, quindi scrive in qualsiasi app anche in aereo, in treno o dietro il firewall dell’azienda. Non invia niente e non aspetta nessun server: tieni premuto Fn, parla, rilascia.',
   short3: [
     ['Sì, *del tutto* offline', 'una volta che i modelli sono sul Mac, la dettatura non ha bisogno di nessuna connessione. Non è una modalità di riserva: è l’unica che c’è.'],
     ['In *qualsiasi* app', 'il testo arriva dov’è il cursore: Mail, Slack, Notion, il terminale, un modulo nel browser.'],
-    ['Gratis', 'col modello vocale di Apple, in {nFree} lingue, per sempre. Parakeet, il modello di NVIDIA, arriva con Pro: {nPro} lingue europee.'],
+    ['Gratis', 'con Parakeet, il modello vocale di NVIDIA, in {nAll} lingue europee, per sempre.'],
   ],
   blocks: [
     {
@@ -64,18 +64,17 @@ const offline: Guide = {
       kind: 'prose',
       h: 'Cosa gira sul Mac, e cosa ha bisogno di internet *una volta*',
       p: [
-        'Tutto quello che nchova fa con la tua voce succede sul tuo Mac: la dettatura, la trascrizione dei meeting, la pulizia dei ripensamenti, le note quando le scrive il modello di Apple o Qwen. Niente di tutto questo chiama un server, quindi non importa se sei online o no.',
-        'Internet serve qualche volta, e mai per la tua voce: per scaricare un modello la prima volta (macOS scarica ogni lingua per il motore di Apple; Parakeet pesa circa 480 MB, una volta sola), per attivare Pro e per cercare gli aggiornamenti. Dopo, spegni il Wi‑Fi e non pensarci più.',
+        'Tutto quello che nchova fa con la tua voce succede sul tuo Mac: la dettatura, la trascrizione dei meeting, la pulizia dei ripensamenti, le note quando le scrive Qwen. Niente di tutto questo chiama un server, quindi non importa se sei online o no.',
+        'Internet serve qualche volta, e mai per la tua voce: per scaricare i modelli la prima volta (Parakeet pesa circa 480 MB, una volta sola), per attivare Pro e per cercare gli aggiornamenti. Dopo, spegni il Wi‑Fi e non pensarci più.',
         'Tre cose sono online per natura, e solo se le scegli tu: le note scritte dal tuo Claude Code o Codex, che mandano la trascrizione del meeting ad Anthropic o a OpenAI; un assistente nel cloud come Claude o ChatGPT collegato ai tuoi meeting, che manda quello che legge al proprio modello; e la sync dei meeting fra i tuoi Mac via iCloud (Pro).',
       ],
     },
     {
       kind: 'points',
-      h: 'Due motori, *tutti e due* sul Mac',
-      lead: 'Ne scegli uno in Impostazioni › Dettatura. Quello che scegli trascrive anche i tuoi meeting.',
+      h: 'Un motore solo, *sul* Mac',
+      lead: 'Lo stesso modello detta e trascrive i tuoi meeting, in ogni piano.',
       items: [
-        ['Riconoscimento vocale di Apple', 'integrato in macOS: niente da scaricare da noi, detta dal primo minuto, in {nFree} lingue. Gratis, per sempre.'],
-        ['Parakeet', 'il modello vocale di NVIDIA, circa 480 MB una volta sola, in {nPro} lingue europee, comprese quelle che Apple non ha, come {proOnly}. Mentre si scarica, continua a dettare Apple.', 'pro'],
+        ['Parakeet', 'il modello vocale di NVIDIA, circa 480 MB, scaricato una volta sola la prima volta che apri nchova, in {nAll} lingue europee. Gratis, per sempre.'],
         ['Dieci minuti alla volta', 'fino a dieci minuti per dettatura, tre mentre si trascrive un meeting; negli ultimi 30 secondi la pillola fa il conto alla rovescia.'],
       ],
     },
@@ -84,7 +83,7 @@ const offline: Guide = {
       h: 'Preparala prima di perdere il segnale',
       steps: [
         '[Scarica nchova](/download?from=offline-steps) e aprila. Ti chiede l’accesso al **Microfono** e all’**Accessibilità**, e di impostare **Premi il tasto 🌐 per** su **Non fare nulla**, così Fn è di nchova e non della dettatura di macOS.',
-        'Scegli le tue lingue, fino a tre. Lascia che macOS le scarichi, o che nchova scarichi Parakeet, mentre sei ancora online.',
+        'Scegli le tue lingue, fino a tre, e lascia che nchova scarichi Parakeet mentre sei ancora online.',
         'Spegni il Wi‑Fi e prova: tieni premuto **Fn**, parla, rilascia.',
       ],
     },
@@ -114,7 +113,7 @@ const multilingual: Guide = {
   title: 'Parla *tutte* le tue lingue. nchova ti sta dietro.',
   lead: 'Scegli fino a tre lingue e parla e basta: nchova capisce quale stai usando, frase per frase e anche a metà frase, e la scrive dov’è il cursore. Nessuna tastiera da cambiare, nessuna impostazione da toccare, niente che parta verso un server.',
   short3: [
-    ['*{nAll}* lingue', '{nFree} gratis col modello di Apple, {nPro} europee con Parakeet (Pro), ognuna contata una volta.'],
+    ['*{nAll}* lingue', 'europee, con Parakeet, in ogni piano.'],
     ['*Tre* insieme', 'nchova ascolta tutte quelle che hai scelto, e tiene quella che stai parlando.'],
     ['*A metà frase*', '«La riunione è domani alle dieci, so please send the deck tonight» esce come l’hai detta.'],
   ],
@@ -164,8 +163,7 @@ const multilingual: Guide = {
       kind: 'prose',
       h: 'Come distingue *le tue lingue*',
       p: [
-        'Col motore di Apple, nchova fa girare un riconoscitore per ogni lingua che hai scelto, tutti insieme, sullo stesso audio. Quando rilasci, li mette a confronto: quanto era sicuro ognuno delle sue parole, e quanto il suo testo somiglia alla sua lingua. Scrive il migliore. Se cambi lingua a metà, fa la stessa scelta tratto per tratto.',
-        'Con Parakeet (Pro), un solo modello conosce {nPro} lingue europee e scrive quello che ha sentito; nchova legge il risultato per capire quale delle tue era.',
+        'Un solo modello, Parakeet, conosce {nAll} lingue europee e scrive quello che ha sentito; nchova legge il risultato per capire quale delle tue era.',
         'Meno lingue tieni, più la scelta è sicura: per questo il limite è tre. Un tratto lungo nell’altra lingua, o uno in fondo alla frase, esce giusto; due parole d’inglese fra due frasi in polacco possono uscire in polacco. I nomi e i termini che usi in tutte le lingue vanno nel vocabolario.',
       ],
     },
@@ -173,8 +171,7 @@ const multilingual: Guide = {
       kind: 'points',
       h: 'Le lingue',
       items: [
-        ['Gratis, col modello di Apple', '{free}.'],
-        ['Con Pro, Parakeet', '{pro}.', 'pro'],
+        ['Gratis, in ogni piano', '{all}.'],
         ['L’app', 'menu e impostazioni di nchova sono in italiano, inglese, tedesco, francese e spagnolo, in qualunque lingua tu detti.'],
       ],
     },
@@ -183,7 +180,7 @@ const multilingual: Guide = {
       h: 'E i meeting in *due lingue*?',
       p: [
         'Funzionano allo stesso modo: nchova riconosce ogni frase nella lingua in cui è stata detta, quindi una call che passa dall’italiano all’inglese viene trascritta in tutte e due. Un breve inciso in un’altra lingua viene letto nella lingua principale del meeting.',
-        'Le note si scrivono nella lingua del meeting, e puoi fargli domande in un’altra: in italiano, inglese, francese, spagnolo, tedesco, portoghese, olandese, giapponese, coreano o cinese, «Cosa abbiamo deciso?» riceve la risposta nella lingua della domanda.',
+        'Le note si scrivono nella lingua del meeting, e puoi fargli domande in un’altra: in italiano, inglese, francese, spagnolo, tedesco, portoghese o olandese, «Cosa abbiamo deciso?» riceve la risposta nella lingua della domanda.',
       ],
     },
     {
@@ -200,9 +197,9 @@ const multilingual: Guide = {
       h: 'Domande in *tutte* le lingue',
       items: [
         ['Posso mischiare due lingue nella stessa frase?', 'Sì, se ogni parte è più lunga di un paio di parole: nchova decide tratto per tratto. Una sola parola straniera dentro una frase conviene insegnarla al vocabolario.'],
-        ['Quali lingue sono gratis?', 'Col modello di Apple: {free}. Pro aggiunge Parakeet e le lingue che conosce solo lui, come {proOnly}.'],
-        ['Perché al massimo tre?', 'Col motore di Apple, ogni lingua in Automatico è un riconoscitore in più che ascolta ogni dettatura; con Parakeet, una lingua in più da distinguere. Con tre la scelta resta sicura e il Mac resta veloce: per dettare in un’altra lingua, togline una delle tre.'],
-        ['Funziona offline in tutte le lingue?', 'Sì: tutti e due i motori girano sul Mac. La prima volta macOS scarica la lingua per il motore di Apple, o nchova scarica Parakeet, una volta sola.'],
+        ['Quali lingue sono gratis?', 'Tutte: {all}.'],
+        ['Perché al massimo tre?', 'Ogni lingua in Automatico è una lingua in più che nchova deve distinguere. Con tre la scelta resta sicura e il Mac resta veloce: per dettare in un’altra lingua, togline una delle tre.'],
+        ['Funziona offline in tutte le lingue?', 'Sì: Parakeet gira sul Mac. La prima volta nchova lo scarica, una volta sola, circa 480 MB.'],
       ],
     },
   ],
@@ -371,11 +368,11 @@ const wisprFlow: Guide = {
         ['Inviato con la tua voce', 'Con Context Awareness, attiva di default: l’app, il campo di testo, il testo sullo schermo', 'Non si invia niente'],
         ['Le tue dettature', 'Archiviazione nel cloud e addestramento dei modelli attivi di default nei piani Free e Pro; si possono spegnere tutti e due', 'Solo sul tuo Mac: non abbiamo server'],
         ['Account', 'Obbligatorio', 'Nessuno'],
-        ['Lingue', 'Più di 100, una per dettatura: «the dominant language wins»', '{nAll}, di cui {nFree} gratis; fino a tre insieme, e cambia lingua anche a metà frase'],
+        ['Lingue', 'Più di 100, una per dettatura: «the dominant language wins»', '{nAll} europee, tutte gratis; fino a tre insieme, e cambia lingua anche a metà frase'],
         ['Le tue parole', 'Dizionario; con «auto-learn words» attivo aggiunge le parole che correggi', 'Vocabolario; impara dalle correzioni che fai subito dopo una dettatura, sul tuo Mac, e puoi annullarle una per una'],
         ['Meeting', 'Notetaker: senza bot; chi parla prende il nome dall’invito, anche nel piano Free; trascritti e conservati nel cloud di Wispr', 'Senza bot; trascritti sul tuo Mac, voci distinte (Pro)'],
         ['Assistenti AI (MCP)', 'Server ospitato da loro, per meeting e note', 'Server locale, per i meeting; mai la tua dettatura'],
-        ['Piano gratuito', '2.000 parole a settimana sul desktop', 'Nessun limite di parole, col modello di Apple'],
+        ['Piano gratuito', '2.000 parole a settimana sul desktop', 'Nessun limite di parole, con Parakeet'],
         ['Piano a pagamento', 'Pro: 15 $ al mese, o 144 $ all’anno', 'Pro: 29,99 € una volta, fino a 3 Mac'],
         ['Gira su', 'Mac, Windows, iPhone, Android', 'Mac con chip Apple e macOS 26'],
       ],
@@ -407,7 +404,7 @@ const wisprFlow: Guide = {
       h: 'Quando Wispr Flow è la *scelta migliore*',
       p: [
         'Se detti su Windows, su iPhone o su Android oltre che sul Mac, Wispr Flow ti segue dappertutto. nchova è un’app per Mac, per i Mac con chip Apple e macOS 26 o successivo.',
-        'Se scrivi in una lingua che non conoscono né Apple né Parakeet, le oltre cento lingue di Wispr Flow coprono più terreno. E i suoi comandi, che riscrivono a voce il testo selezionato, in nchova non hanno un equivalente: nchova scrive quello che hai detto e non aggiunge mai una parola.',
+        'Se scrivi in una lingua che Parakeet non conosce, come il giapponese o il cinese, le oltre cento lingue di Wispr Flow coprono più terreno. E i suoi comandi, che riscrivono a voce il testo selezionato, in nchova non hanno un equivalente: nchova scrive quello che hai detto e non aggiunge mai una parola.',
         'Se non ti ritrovi in niente di tutto questo, lo scambio è semplice: lo stesso gesto, senza che la tua voce esca dal Mac, senza account, senza abbonamento.',
       ],
     },
@@ -425,11 +422,11 @@ const wisprFlow: Guide = {
       kind: 'faq',
       h: 'Domande, *a voce*',
       items: [
-        ['nchova è precisa quanto Wispr Flow?', 'Provala sulla tua voce: per 30 giorni la prova gratuita include tutto. nchova usa il modello vocale di Apple o Parakeet di NVIDIA sul tuo Mac; Wispr Flow usa un modello suo nel suo cloud.'],
+        ['nchova è precisa quanto Wispr Flow?', 'Provala sulla tua voce: per 30 giorni la prova gratuita include tutto. nchova usa Parakeet di NVIDIA sul tuo Mac; Wispr Flow usa un modello suo nel suo cloud.'],
         ['Serve un account?', 'No. Scarichi nchova e funziona. Pro è una chiave di licenza che arriva per email.'],
         ['nchova funziona su Windows o su iPhone?', 'No: è fatta per i Mac con chip Apple e macOS 26 o successivo.'],
         ['Funziona anche nei meeting?', 'Sì, e senza bot: nchova si accorge della call, la trascrive sul Mac, distingue le voci (Pro) e scrive le note quando chiudi. Guarda [come trascrive una call su Zoom](@transcribe/zoom/).'],
-        ['Cosa succede dopo la prova?', 'nchova resta gratis coi modelli di Apple: dettatura, meeting, note. Pro aggiunge Parakeet, le voci distinte e riconosciute per nome, le note migliori e la sync iCloud, a 29,99 € una volta sola.'],
+        ['Cosa succede dopo la prova?', 'nchova resta gratis: dettatura, meeting, note. Pro aggiunge le voci distinte e riconosciute per nome, le note migliori e la sync iCloud, a 29,99 € una volta sola.'],
       ],
     },
   ],
@@ -478,12 +475,12 @@ const superwhisper: Guide = {
       them: 'Superwhisper',
       rows: [
         ['Dove trascrive', 'Sul Mac con modelli locali, o nel cloud (il suo S1, o i modelli di Deepgram ed ElevenLabs), a scelta per ogni modalità', 'Sul tuo Mac, sempre'],
-        ['Piano gratuito', 'Modelli Whisper locali, due modalità senza elaborazione AI', 'Dettatura, meeting e note coi modelli di Apple'],
+        ['Piano gratuito', 'Modelli Whisper locali, due modalità senza elaborazione AI', 'Dettatura, meeting e note, con Parakeet e Qwen sul Mac'],
         ['Meeting', 'Una modalità meeting che avvii tu; l’altra parte della call richiede Pro', 'Si accorge della call, chiede, segue il tuo calendario'],
         ['Chi parla', 'Separazione dei parlanti (Pro), non usata nei riassunti AI', 'Voce 1, Voce 2…, col nome riconosciuto dalla voce fra gli invitati (Pro)'],
         ['Note', 'Da una modalità AI, locale o nel cloud', 'Scritte quando finisce la call, attorno ai tuoi appunti'],
         ['Assistenti AI (MCP)', 'Server locale per la cronologia delle dettature (macOS)', 'Server locale per i tuoi meeting; mai la tua dettatura'],
-        ['Lingue', 'Più di 100, a seconda del modello', '{nAll}, di cui {nFree} gratis; fino a tre insieme, e cambia lingua anche a metà frase'],
+        ['Lingue', 'Più di 100, a seconda del modello', '{nAll} europee, tutte gratis; fino a tre insieme, e cambia lingua anche a metà frase'],
         ['Riscrittura', 'Modalità AI che formattano e riscrivono quello che hai detto', 'Scrive quello che hai detto; la pulizia può solo togliere parole'],
         ['Piano a pagamento', 'Pro: 8,49 $ al mese, 84,99 $ all’anno o 249,99 $ a vita', 'Pro: 29,99 € una volta, fino a 3 Mac'],
         ['Gira su', 'Mac (anche Intel), Windows, iPhone, Android', 'Mac con chip Apple e macOS 26'],
@@ -525,9 +522,9 @@ const superwhisper: Guide = {
       kind: 'faq',
       h: 'Domande, *a voce*',
       items: [
-        ['nchova usa anche Parakeet?', 'Sì: con Pro, Parakeet di NVIDIA gira sul tuo Mac in {nPro} lingue europee. Senza Pro lavora il modello vocale di Apple, in {nFree} lingue.'],
+        ['nchova usa anche Parakeet?', 'Sì: Parakeet di NVIDIA gira sul tuo Mac in {nAll} lingue europee, in ogni piano.'],
         ['nchova funziona offline?', 'Sì: dettatura, meeting e note scritte sul Mac funzionano senza connessione. Internet serve per scaricare i modelli la prima volta, per attivare Pro e per gli aggiornamenti. Leggi la guida alla [dettatura offline](@dictation/offline/).'],
-        ['Posso provarla prima di pagare?', 'Trenta giorni con tutto, senza carta e senza account. Dopo resta gratis coi modelli di Apple.'],
+        ['Posso provarla prima di pagare?', 'Trenta giorni con tutto, senza carta e senza account. Dopo resta gratis.'],
         ['C’è una licenza a vita?', 'Pro è a vita: 29,99 € una volta, fino a 3 Mac, con tutti gli aggiornamenti inclusi finché nchova ne riceve.'],
       ],
     },
@@ -598,11 +595,11 @@ const otter: Guide = {
         ['L’audio', 'Conservato con la conversazione, esportabile in mp3', 'Mai conservato: solo il testo'],
         ['Addestramento', 'La sua informativa sulla privacy consente l’addestramento su audio e trascrizioni de-identificati', 'Non ci arriva niente su cui addestrare'],
         ['Chi parla', 'Riconosciuto da impronte vocali conservate da Otter, condivise in un workspace', 'Con Pro, Voce 1, Voce 2…, col nome riconosciuto da impronte vocali tenute sul tuo Mac; senza Pro, «Io» e «Altri»'],
-        ['Lingue', '6, una per conversazione (il francese può passare all’inglese)', '{nAll}, di cui {nFree} gratis; fino a tre insieme, frase per frase'],
+        ['Lingue', '6, una per conversazione (il francese può passare all’inglese)', '{nAll} europee, tutte gratis; fino a tre insieme, frase per frase'],
         ['Dettatura', 'Nessuna', 'Tieni premuto Fn, in qualsiasi app'],
         ['Senza internet', 'Registra, e trascrive dopo il caricamento', 'Trascrive come sempre'],
         ['Assistenti AI (MCP)', 'Un server nel cloud di Otter', 'Un server locale, sul tuo Mac'],
-        ['Piano gratuito', '300 minuti al mese; i primi 30 minuti di ogni conversazione; le ultime 25 conversazioni', 'Nessun limite, coi modelli di Apple'],
+        ['Piano gratuito', '300 minuti al mese; i primi 30 minuti di ogni conversazione; le ultime 25 conversazioni', 'Nessun limite'],
         ['Piano a pagamento', 'Pro: 16,99 $ al mese, o 8,33 $ al mese con addebito annuale', 'Pro: 29,99 € una volta, fino a 3 Mac'],
         ['Gira su', 'Web, Mac, Windows, iPhone, Android', 'Mac con chip Apple e macOS 26'],
       ],
@@ -633,7 +630,7 @@ const otter: Guide = {
     {
       kind: 'demo',
       h: 'Le note, *quando finisce la call*',
-      lead: 'Scritte attorno a quello che hai annotato, col modello che scegli tu: quello di Apple o Qwen sul Mac, o il tuo Claude Code o Codex. Poi chiedi al meeting cosa si è deciso.',
+      lead: 'Scritte attorno a quello che hai annotato, col modello che scegli tu: Qwen sul Mac, o il tuo Claude Code o Codex. Poi chiedi al meeting cosa si è deciso.',
       demo: { name: 'notes' },
     },
     {
@@ -708,14 +705,14 @@ const granola: Guide = {
       rows: [
         ['Bot nella call', 'Nessuno', 'Nessuno'],
         ['Dove trascrive', 'Nel cloud: Deepgram, AssemblyAI', 'Sul tuo Mac'],
-        ['Chi scrive le note', 'Modelli nel cloud, fra cui quelli di OpenAI e Anthropic', 'Il modello di Apple o Qwen sul Mac, o il tuo Claude Code o Codex'],
+        ['Chi scrive le note', 'Modelli nel cloud, fra cui quelli di OpenAI e Anthropic', 'Qwen sul Mac, o il tuo Claude Code o Codex'],
         ['Le tue trascrizioni', 'Conservate su AWS negli USA finché non le cancelli; cancellazione automatica facoltativa', 'Sul tuo Mac, e nel tuo iCloud se attivi la sync'],
         ['Addestramento', 'Dati anonimizzati usati di default nei piani Basic e Business, con la possibilità di rinunciare', 'Non ci arriva niente su cui addestrare'],
         ['Quando parte', 'Ti avvisa della call; parte quando fai clic, o quando apri la nota del meeting', 'Si accorge della call e chiede, o parte da sola'],
         ['Chi parla', '«Me» e «Them»; sul desktop, i nomi dei partecipanti presi dall’app della call', 'Voce 1, Voce 2…, col nome riconosciuto dalla voce fra gli invitati (Pro)'],
         ['Dettatura', 'Solo per fare una domanda alla sua Chat', 'Tieni premuto Fn, in qualsiasi app'],
         ['Senza internet', 'La trascrizione ha bisogno della connessione', 'Funziona uguale'],
-        ['Piano gratuito', 'Meeting illimitati; visibili le note degli ultimi 30 giorni', 'Illimitato, coi modelli di Apple; niente di nascosto'],
+        ['Piano gratuito', 'Meeting illimitati; visibili le note degli ultimi 30 giorni', 'Illimitato, note comprese; niente di nascosto'],
         ['Piano a pagamento', 'Business: 14 $ al mese per utente, con addebito mensile', 'Pro: 29,99 € una volta, fino a 3 Mac'],
         ['Account', 'Accesso con Google o Microsoft', 'Nessuno'],
         ['Gira su', 'Mac, Windows, iPhone, Android', 'Mac con chip Apple e macOS 26'],
@@ -811,11 +808,11 @@ const macwhisper: Guide = {
         ['Meeting', 'Rileva la call e la registra, con una trascrizione dal vivo (Pro; per la sua documentazione il rilevamento è in beta)', 'Si accorge della call e chiede; gratis'],
         ['Calendario', 'Non descritto nella sua documentazione', 'Dà al meeting il nome dell’evento ed elenca chi era invitato'],
         ['Chi parla', 'Parlanti distinti (Pro)', 'Voce 1, Voce 2…, col nome riconosciuto dalla voce fra gli invitati (Pro)'],
-        ['Note e chat', 'Con le tue chiavi API, o con un modello locale via Ollama o LM Studio (Pro)', 'Scritte quando finisce la call: il modello di Apple, gratis; Qwen sul Mac, o il tuo Claude Code o Codex (Pro)'],
+        ['Note e chat', 'Con le tue chiavi API, o con un modello locale via Ollama o LM Studio (Pro)', 'Scritte quando finisce la call: Qwen 4B sul Mac, gratis; Qwen 9B, o il tuo Claude Code o Codex (Pro)'],
         ['L’audio', 'La registrazione resta con la trascrizione', 'Mai conservato: solo il testo'],
         ['Dettatura', 'Dettatura di base gratis; qualità migliore e prompt AI con Pro', 'Tieni premuto Fn, in qualsiasi app; Parakeet con Pro'],
         ['Assistenti AI (MCP)', 'Nessun server MCP nella sua documentazione; uno strumento da riga di comando per script e agenti AI', 'Un server MCP locale per i tuoi meeting, gratis'],
-        ['Lingue', 'Circa 100, con Whisper', '{nAll}: {nFree} gratis, {nPro} europee con Pro; fino a tre insieme, e cambia lingua anche a metà frase'],
+        ['Lingue', 'Circa 100, con Whisper', '{nAll} europee, tutte gratis; fino a tre insieme, e cambia lingua anche a metà frase'],
         ['Prezzo', 'Gratis; Pro 64 € una volta (65 € al checkout di Gumroad)', 'Gratis; Pro 29,99 € una volta, fino a 3 Mac'],
         ['Gira su', 'macOS 15 o successivo, chip Apple o Intel; un’app separata su iPhone e iPad', 'macOS 26 o successivo, chip Apple'],
       ],
@@ -830,7 +827,7 @@ const macwhisper: Guide = {
     {
       kind: 'demo',
       h: 'Le note, *senza chiavi* da incollare',
-      lead: 'nchova scrive le note col modello di Apple sul Mac, o con Qwen, che scarica e fa girare per te, o col tuo Claude Code o Codex, collegato col tuo abbonamento. Nessuna chiave API da comprare o da incollare.',
+      lead: 'nchova scrive le note con Qwen, che scarica e fa girare sul Mac per te, o col tuo Claude Code o Codex, collegato col tuo abbonamento. Nessuna chiave API da comprare o da incollare.',
       demo: { name: 'notes' },
     },
     {
@@ -846,10 +843,10 @@ const macwhisper: Guide = {
       kind: 'faq',
       h: 'Domande, *a voce*',
       items: [
-        ['nchova può trascrivere un file audio?', 'Sì, un file audio o video alla volta, fino a quattro ore: scegli **Trascrivi un file…** nella barra dei menu, trascinalo sulla finestra **Meeting** o usa **Apri con › nchova** nel Finder. C’è anche nella versione gratuita, coi modelli di Apple. Per tanti file in blocco o un link di YouTube, MacWhisper è fatta apposta.'],
-        ['Usano tutte e due Parakeet?', 'Sì: con Pro, tutte e due possono usare Parakeet di NVIDIA sul Mac. nchova lo usa sia per la dettatura sia per i meeting, in {nPro} lingue europee.'],
-        ['nchova ha bisogno di una chiave API per le note?', 'No. Il modello di Apple e Qwen girano sul Mac; Claude Code e Codex usano il tuo abbonamento, collegato una volta. Nessuna chiave passa da nchova.'],
-        ['Posso provarla prima?', 'Trenta giorni con tutto, senza carta e senza account. Poi resta gratis coi modelli di Apple.'],
+        ['nchova può trascrivere un file audio?', 'Sì, un file audio o video alla volta, fino a quattro ore: scegli **Trascrivi un file…** nella barra dei menu, trascinalo sulla finestra **Meeting** o usa **Apri con › nchova** nel Finder. C’è anche nella versione gratuita. Per tanti file in blocco o un link di YouTube, MacWhisper è fatta apposta.'],
+        ['Usano tutte e due Parakeet?', 'Sì: tutte e due usano Parakeet di NVIDIA sul Mac. nchova lo usa sia per la dettatura sia per i meeting, in {nAll} lingue europee, in ogni piano.'],
+        ['nchova ha bisogno di una chiave API per le note?', 'No. Qwen gira sul Mac; Claude Code e Codex usano il tuo abbonamento, collegato una volta. Nessuna chiave passa da nchova.'],
+        ['Posso provarla prima?', 'Trenta giorni con tutto, senza carta e senza account. Poi resta gratis.'],
       ],
     },
   ],
@@ -911,7 +908,7 @@ const zoom: Guide = {
   short3: [
     ['*Qualsiasi* call su Zoom', 'tua o di qualcun altro, col piano gratuito o a pagamento: se la senti, nchova la trascrive.'],
     ['*Nessun* bot', 'nel meeting non entra nessuno. nchova ascolta dal tuo Mac, nell’app di Zoom o nel browser.'],
-    ['Gratis', 'trascrizioni e note coi modelli di Apple sono gratis; Pro aggiunge le voci distinte, Parakeet e note migliori.'],
+    ['Gratis', 'trascrizioni e note sono gratis; Pro aggiunge le voci distinte e note migliori.'],
   ],
   blocks: [
     {
@@ -988,7 +985,7 @@ const meet: Guide = {
   short3: [
     ['*Qualsiasi* Meet', 'Gmail gratuito o Workspace, host od ospite: se senti la call, nchova la trascrive.'],
     ['*Nessuna* estensione', 'nchova riconosce una call su Meet dal titolo della finestra del browser, e chiede.'],
-    ['*{nAll}* lingue', '{nFree} gratis col modello di Apple, {nPro} europee con Pro; una call che passa da una tua lingua all’altra viene trascritta in tutte e due.'],
+    ['*{nAll}* lingue', 'europee, tutte gratis; una call che passa da una tua lingua all’altra viene trascritta in tutte e due.'],
   ],
   blocks: [
     {
@@ -1002,7 +999,7 @@ const meet: Guide = {
       h: 'Cosa ti dà Meet, *e a chi*',
       p: [
         'Le trascrizioni di Meet richiedono un’edizione di Workspace da Business Standard in su, o Workspace Individual, e coprono otto lingue. Le avvia l’host, o qualcuno dell’organizzazione dell’host, e vengono salvate nel Drive dell’organizzatore. «Prendi appunti per me» di Gemini richiede, dalla parte dell’organizzatore, un piano Workspace o Google AI idoneo, e una sola lingua per meeting. Mentre una delle due è attiva, tutti nella call vedono un’icona.',
-        'Un account Gmail gratuito non ha né l’una né l’altra, e un ospite di un’altra azienda non può avviarle. A nchova non serve il permesso di Meet: trascrive quello che suona il tuo Mac e quello che sente il tuo microfono, in {nFree} lingue gratis, o {nPro} europee con Pro.',
+        'Un account Gmail gratuito non ha né l’una né l’altra, e un ospite di un’altra azienda non può avviarle. A nchova non serve il permesso di Meet: trascrive quello che suona il tuo Mac e quello che sente il tuo microfono, in {nAll} lingue europee, gratis.',
       ],
     },
     {
@@ -1055,7 +1052,7 @@ const teams: Guide = {
   lead: 'In Teams la trascrizione dipende dall’azienda dell’organizzatore e dai suoi criteri; un ospite esterno non può avviarla, e il riepilogo AI richiede una licenza Teams Premium o Copilot. nchova trascrive qualsiasi call su Teams dal tuo Mac, nell’app o nel browser: nessun bot, nessuna licenza, e l’audio non lascia mai il Mac.',
   short3: [
     ['*Qualsiasi* call su Teams', 'di lavoro o personale, da organizzatore o da ospite: se la senti, nchova la trascrive.'],
-    ['*Nessuna* licenza', 'né Premium né Copilot: note scritte sul Mac, gratis col modello di Apple.'],
+    ['*Nessuna* licenza', 'né Premium né Copilot: note scritte sul Mac, gratis.'],
     ['*Tua*', 'la trascrizione è sul tuo Mac, non nel OneDrive dell’organizzatore.'],
   ],
   blocks: [
@@ -1093,7 +1090,7 @@ const teams: Guide = {
     {
       kind: 'demo',
       h: 'Il riepilogo, *senza Copilot*',
-      lead: 'Note e prossimi passi scritti quando finisce la call, dal modello di Apple sul Mac, da Qwen, o dal tuo Claude Code o Codex. Poi chiedi al meeting cosa devi fare.',
+      lead: 'Note e prossimi passi scritti quando finisce la call, da Qwen sul Mac, o dal tuo Claude Code o Codex. Poi chiedi al meeting cosa devi fare.',
       demo: { name: 'notes' },
     },
     {
@@ -1124,14 +1121,14 @@ const dragon: Guide = {
   short: 'Dragon',
   metaTitle: 'Alternativa a Dragon per Mac, offline, in ogni app — nchova',
   description:
-    'Dragon per Mac è finito nel 2018. Con nchova detti in ogni app del Mac, offline, col tuo vocabolario: gratis col modello di Apple, o Pro a 29,99 € una volta.',
+    'Dragon per Mac è finito nel 2018. Con nchova detti in ogni app del Mac, offline, col tuo vocabolario: gratis, o Pro a 29,99 € una volta.',
   kicker: 'nchova vs Dragon',
   title: 'Dragon ha lasciato il Mac. *La dettatura no.*',
   lead: 'Nuance ha smesso di vendere Dragon per Mac il 22 ottobre 2018 e da allora non l’ha più aggiornato; il Dragon di oggi gira su Windows. nchova è un programma di dettatura per il Mac che hai adesso: tieni premuto Fn e parla in qualsiasi app, offline, con nomi e termini scritti come vuoi tu. Quello che non fa è comandare il Mac con la voce: per quello, macOS ha Controllo vocale.',
   short3: [
     ['*Qualsiasi* app', 'Word, Pages, Mail, un modulo nel browser, il terminale: il testo arriva dov’è il cursore.'],
     ['*Sul* Mac', 'la voce diventa testo sul Mac stesso, offline: nessun account, non si carica niente.'],
-    ['*29,99 €* una volta', 'per Pro, fino a tre Mac; o gratis per sempre col modello vocale di Apple.'],
+    ['*29,99 €* una volta', 'per Pro, fino a tre Mac; la dettatura resta gratis per sempre.'],
   ],
   blocks: [
     {
@@ -1178,7 +1175,7 @@ const dragon: Guide = {
         ['Dettatura', 'Dal vivo, e da file audio registrati', 'Dal vivo in qualsiasi app del Mac, e da file audio o video fino a quattro ore'],
         ['Comandi vocali', 'Comandi e macro personalizzati, modifica e formattazione a voce', 'Nessuno: per i comandi, Controllo vocale di macOS'],
         ['Le tue parole', 'Parole ed elenchi di parole personalizzati; Dragon Legal ha un vocabolario giuridico integrato', '**Impostazioni › Vocabolario**, e per ogni parola come la sente il motore; impara anche dalle correzioni che fai subito dopo una dettatura'],
-        ['Prezzo', 'Non indicato: la pagina di Nuance ti chiede di contattarli', 'Gratis col modello di Apple; Pro 29,99 € una volta, fino a 3 Mac'],
+        ['Prezzo', 'Non indicato: la pagina di Nuance ti chiede di contattarli', 'Gratis; Pro 29,99 € una volta, fino a 3 Mac'],
       ],
     },
     {
@@ -1186,11 +1183,11 @@ const dragon: Guide = {
       h: 'Se arrivi *da Dragon*',
       lead: 'Cosa funziona come sei abituato, e cosa funziona in un altro modo.',
       items: [
-        ['Nessun addestramento', 'niente da leggere ad alta voce prima di cominciare: nchova scrive dalla prima frase, col modello di Apple o con Parakeet di NVIDIA.'],
+        ['Nessun addestramento', 'niente da leggere ad alta voce prima di cominciare: nchova scrive dalla prima frase, con Parakeet di NVIDIA.'],
         ['Le tue parole', 'in **Impostazioni › Vocabolario**: nomi, sigle, termini del tuo mestiere, e come li sente il motore.'],
         ['Nessun comando', 'non dici «virgola», «nuovo paragrafo» o «seleziona questo»: la punteggiatura la scrive nchova per te, e correggi con la tastiera.'],
-        ['Ripensamenti', '«venerdì, anzi no, lunedì» diventa «lunedì», se attivi la pulizia in **Impostazioni › Dettatura**, con Apple Intelligence attiva. Può solo togliere parole, mai aggiungerne.'],
-        ['Lingue', '{nAll}, fino a tre insieme, frase per frase: {nFree} gratis col modello di Apple, {nPro} europee con Parakeet (Pro).'],
+        ['Ripensamenti', '«venerdì, anzi no, lunedì» diventa «lunedì», se attivi la pulizia in **Impostazioni › Dettatura**. Può solo togliere parole, mai aggiungerne.'],
+        ['Lingue', '{nAll} europee, tutte gratis, fino a tre insieme, frase per frase.'],
       ],
     },
     {
@@ -1228,7 +1225,7 @@ const dragon: Guide = {
         ['Posso dettare la punteggiatura?', 'Non serve: nchova scrive la punteggiatura da come parli. Non ci sono comandi vocali.'],
         ['Funziona in Word?', 'Sì, e in qualsiasi altra app: il testo arriva dov’è il cursore, in Word, Pages, Documenti Google nel browser, Mail o il terminale. Se non c’è dove scrivere, il testo ti aspetta negli appunti.'],
         ['È abbastanza riservata per il lavoro legale o medico?', 'La tua voce diventa testo sul Mac e non viene mai caricata: nchova non ha una modalità online per la dettatura. Se questo rispetta le regole della tua professione, lo valuti tu, o il tuo studio.'],
-        ['Posso provarla prima?', 'Trenta giorni con tutto, senza carta e senza account. Poi resta gratis col modello di Apple.'],
+        ['Posso provarla prima?', 'Trenta giorni con tutto, senza carta e senza account. Poi la dettatura resta gratis.'],
       ],
     },
   ],
@@ -1259,7 +1256,7 @@ const noBot: Guide = {
   short3: [
     ['*Nessun* bot', 'nel meeting non entra niente: nchova sente quello che suona il tuo Mac e quello che sente il tuo microfono, in qualsiasi app di call.'],
     ['*Niente* da caricare', 'la trascrizione si scrive sul tuo Mac, e l’audio non viene mai conservato. Lì si scrivono anche le note, a meno che tu non scelga il tuo Claude Code o Codex.'],
-    ['Gratis', 'trascrizioni e note coi modelli di Apple, senza limiti di minuti o di meeting. Pro, 29,99 € una volta, distingue le voci e scrive note migliori.'],
+    ['Gratis', 'trascrizioni e note, senza limiti di minuti o di meeting. Pro, 29,99 € una volta, distingue le voci e scrive note migliori.'],
   ],
   blocks: [
     {
@@ -1327,8 +1324,8 @@ const noBot: Guide = {
       h: 'Chi scrive *le note*',
       lead: 'Lo scegli tu, in **Impostazioni › Note**. Solo l’ultimo lascia il Mac, e solo se lo scegli.',
       items: [
-        ['Apple Intelligence', 'sul Mac, gratis: note brevi, gli argomenti e le decisioni.'],
-        ['Qwen3.5 4B o 9B', 'anche lui sul Mac, scaricato una volta (2,7 o 5,7 GB): note migliori, e niente lascia il Mac.', 'pro'],
+        ['Qwen3.5 4B', 'sul Mac, scaricato una volta (2,7 GB), gratis: gli argomenti, le decisioni e chi fa cosa, e niente lascia il Mac.'],
+        ['Qwen3.5 9B', 'anche lui sul Mac (5,7 GB, 16 GB di RAM): note migliori, sempre sul Mac.', 'pro'],
         ['Il tuo Claude Code o Codex', 'le note migliori, in pochi secondi, col tuo abbonamento: la trascrizione, mai l’audio, va ad Anthropic o a OpenAI.', 'pro'],
       ],
     },
@@ -1363,7 +1360,7 @@ const noBot: Guide = {
       h: 'Domande, *a voce*',
       items: [
         ['Gli altri sanno che nchova sta trascrivendo?', 'Nella call non compare niente, perché nchova non c’è. Dove la legge, o la tua azienda, lo chiede, di’ alle persone con cui parli che stai trascrivendo.'],
-        ['È davvero gratis?', 'Sì: trascrizioni e note coi modelli di Apple, in {nFree} lingue, senza limiti di minuti o di meeting. Pro, 29,99 € una volta, aggiunge le voci distinte, le {nPro} lingue europee di Parakeet e note migliori.'],
+        ['È davvero gratis?', 'Sì: trascrizioni e note, in {nAll} lingue, senza limiti di minuti o di meeting. Pro, 29,99 € una volta, aggiunge le voci distinte e note migliori.'],
         ['Può prendere note in un meeting in cui non ci sono?', 'No. nchova trascrive quello che sente il tuo Mac, quindi nella call devi esserci tu, o il tuo Mac. Un bot può partecipare al posto tuo; nchova no.'],
         ['Con quali app di call funziona?', 'Zoom, Google Meet, Microsoft Teams, Slack, FaceTime, Webex e le call nel browser; qualsiasi altra call si avvia dalla barra dei menu. Guarda [Zoom](@transcribe/zoom/), [Google Meet](@transcribe/google-meet/) e [Teams](@transcribe/teams/).'],
         ['Posso chiedere a Claude o a ChatGPT dei miei meeting?', 'Sì: il server MCP di nchova gira sul tuo Mac e si collega con un clic. Guarda [i meeting nel tuo assistente](@mcp/).'],
@@ -1428,10 +1425,10 @@ const audioFiles: Guide = {
     'Trascrivi audio in testo sul Mac: note vocali, audio di WhatsApp, interviste, lezioni da sbobinare e video fino a quattro ore. Gratis, offline, niente caricato.',
   kicker: 'da audio a testo',
   title: 'Trascina una registrazione. *Ecco il testo.*',
-  lead: 'Un memo vocale dell’iPhone, un audio di WhatsApp, un’intervista, una lezione da sbobinare, il sonoro di un video: trascinalo su nchova e viene trascritto sul tuo Mac, poi riassunto in note. Non si carica niente, non si contano i minuti, ed è gratis col modello vocale di Apple.',
+  lead: 'Un memo vocale dell’iPhone, un audio di WhatsApp, un’intervista, una lezione da sbobinare, il sonoro di un video: trascinalo su nchova e viene trascritto sul tuo Mac, poi riassunto in note. Non si carica niente, non si contano i minuti, ed è gratis.',
   short3: [
     ['Fino a *quattro ore*', 'audio o video, un file alla volta: se ne trascini diversi, aspettano il loro turno.'],
-    ['*Gratis*, sul Mac', 'col modello vocale di Apple, in {nFree} lingue: nessun account, niente caricato, quanti file vuoi.'],
+    ['*Gratis*, sul Mac', 'con Parakeet, in {nAll} lingue: nessun account, niente caricato, quanti file vuoi.'],
     ['Poi le *note*', 'gli argomenti e cosa si è deciso, scritti quando il file finisce, e una chat per fargli domande.'],
   ],
   blocks: [
@@ -1477,7 +1474,7 @@ const audioFiles: Guide = {
               ['Voce 1 · 0:14', 'Riesci a prendere Giulia per strada? Ha la macchina dal meccanico.'],
             ],
             notes: [['Sabato', ['Cena da Marco alle otto; portare il dolce e da bere.', 'Passare a prendere Giulia per strada.']]],
-            caption: 'Un audio di WhatsApp: il suo nome non diceva niente, così il titolo gliel’ha dato il modello del Mac.',
+            caption: 'Un audio di WhatsApp: il suo nome non diceva niente, così il titolo gliel’ha dato il modello delle note.',
           },
           {
             tab: 'Video',
@@ -1533,7 +1530,7 @@ const audioFiles: Guide = {
       h: 'Ogni file diventa *un meeting*',
       lead: 'Nella finestra **Meeting**, come le tue call: sotto il giorno in cui è stato registrato, con la sua trascrizione, le sue note e la sua chat.',
       items: [
-        ['Il titolo', 'il nome del file. Quando il nome non dice niente, come «Nuova registrazione 12» o quello di WhatsApp, gliene dà uno il modello del Mac, da quello che è stato detto, con Apple Intelligence attiva.'],
+        ['Il titolo', 'il nome del file. Quando il nome non dice niente, come «Nuova registrazione 12» o quello di WhatsApp, gliene dà uno il modello che scrive le note, da quello che è stato detto.'],
         ['La data', 'quando è stato registrato, presa dal file stesso: un memo di martedì va sotto martedì.'],
         ['Le voci', 'distinte, Voce 1, Voce 2…, e chiamate per nome con un clic.', 'pro'],
         ['Le note', 'gli argomenti e cosa si è deciso, dal modello che scegli tu, come dopo una call. Poi chiedi: «Cosa ha detto sui prezzi?»'],
@@ -1545,7 +1542,7 @@ const audioFiles: Guide = {
       h: 'Sbobinare lezioni *e interviste*',
       p: [
         'Una lezione di due ore o una lunga intervista sono solo un file più lungo: nchova lo legge sul Mac, col suo ritmo, mentre fai altro. Se nel frattempo registri un meeting o cominci una lunga dettatura, il file aspetta e riprende quando hai finito.',
-        'Con Pro, le voci vengono distinte, così il docente e le domande dall’aula, o tu e la persona che hai intervistato, non sono un unico blocco di testo. Con le {nPro} lingue europee di Parakeet, si trascrive anche una lezione in polacco o in olandese.',
+        'Con Pro, le voci vengono distinte, così il docente e le domande dall’aula, o tu e la persona che hai intervistato, non sono un unico blocco di testo. Con le {nAll} lingue europee di Parakeet, si trascrive anche una lezione in polacco o in olandese.',
         'La prossima volta puoi saltare la registrazione: col Mac sul banco, nchova trascrive una lezione o un meeting in sala mentre succede, offline.',
       ],
     },
@@ -1563,11 +1560,11 @@ const audioFiles: Guide = {
       kind: 'faq',
       h: 'Domande sui *file*',
       items: [
-        ['È davvero gratis?', 'Sì. La trascrizione dei file è nella versione gratuita, col modello vocale di Apple, in {nFree} lingue, senza limiti sul numero di file. Pro aggiunge le voci distinte, le {nPro} lingue europee di Parakeet e note migliori.'],
+        ['È davvero gratis?', 'Sì. La trascrizione dei file è nella versione gratuita, in {nAll} lingue, senza limiti sul numero di file. Pro aggiunge le voci distinte e note migliori.'],
         ['La mia registrazione viene caricata da qualche parte?', 'No. Il file viene letto e trascritto sul tuo Mac, e resta dov’era: nchova non copia niente. Solo se scegli il tuo Claude Code o Codex per scrivere le note, la trascrizione, non l’audio, va ad Anthropic o a OpenAI.'],
         ['Come porto un audio di WhatsApp sul Mac?', 'Sull’iPhone, condividilo da WhatsApp con AirDrop: arriva sul Mac come file. Poi trascinalo sulla finestra **Meeting**.'],
         ['Quanto può essere lungo un file?', 'Fino a quattro ore. Se ne trascini diversi, vengono trascritti uno dopo l’altro.'],
-        ['Quali lingue?', '{nAll}: {nFree} gratis col modello di Apple, {nPro} europee con Parakeet (Pro). Una registrazione che passa da una tua lingua all’altra viene trascritta in tutte e due.'],
+        ['Quali lingue?', '{nAll} europee, tutte gratis, con Parakeet. Una registrazione che passa da una tua lingua all’altra viene trascritta in tutte e due.'],
         ['Posso riascoltare l’audio accanto alla trascrizione?', 'Non in nchova: tiene le parole, e il tuo file resta tuo, dov’era. Per una trascrizione da correggere mentre ascolti, MacWhisper è fatta apposta.'],
       ],
     },
