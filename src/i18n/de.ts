@@ -72,7 +72,7 @@ const de: Dict = {
       ['Ohne Halten', 'halte Fn, drück die Leertaste und lass los: sprich bis zu zehn Minuten, dann ein Tippen auf Fn und der Text ist da. „Äh“ und „ähm“ bleiben draußen.'],
       ['Parakeet', 'das Spracherkennungsmodell von NVIDIA, auf deinem Mac, in {nPro} europäischen Sprachen.', 'pro'],
     ],
-    languages: { title: 'Sprachen', free: 'Gratis', pro: 'Pro ergänzt' },
+    languages: { title: 'Sprachen', free: 'Gratis, in jedem Plan' },
     demo: {
       app: 'Notizen',
       doc: 'Launch',

@@ -16,14 +16,14 @@ const offline: Guide = {
   short: 'Offline dictation',
   metaTitle: 'Offline dictation for Mac, in any app — nchova',
   description:
-    'Dictate into any Mac app with no internet: nchova turns speech into text on the Mac itself, with Apple’s model or NVIDIA’s Parakeet. Your voice never leaves it.',
+    'Dictate into any Mac app with no internet: nchova turns speech into text on the Mac itself, with NVIDIA’s Parakeet. Your voice never leaves it.',
   kicker: 'offline dictation',
   title: 'Dictation that works *with the Wi‑Fi off*.',
   lead: 'nchova turns your voice into text on the Mac itself, so it types into any app on a plane, on a train or behind a company firewall. Nothing is uploaded and nothing waits for a server: hold Fn, speak, let go.',
   short3: [
     ['Yes, *fully* offline', 'once its models are on the Mac, dictation needs no connection at all. Not a fallback mode: the only mode there is.'],
     ['In *any* app', 'the text lands where your cursor is: Mail, Slack, Notion, a terminal, a form in the browser.'],
-    ['Free', 'with Apple’s speech model, in {nFree} languages, for good. Parakeet, NVIDIA’s model, comes with Pro: {nPro} European languages.'],
+    ['Free', 'with Parakeet, NVIDIA’s speech model, in {nAll} European languages, for good.'],
   ],
   blocks: [
     {
@@ -64,18 +64,17 @@ const offline: Guide = {
       kind: 'prose',
       h: 'What runs on the Mac, and what needs the internet *once*',
       p: [
-        'Everything nchova does with your voice happens on your Mac: dictation, the transcription of meetings, the cleanup of second thoughts, the notes when Apple’s model or Qwen writes them. None of it calls a server, so none of it cares whether you are online.',
-        'The internet is needed a few times, and never for your voice: to download a model the first time (macOS fetches each language for Apple’s engine; Parakeet is about 480 MB, once), to activate Pro, and to look for updates. After that, turn the Wi‑Fi off and forget about it.',
+        'Everything nchova does with your voice happens on your Mac: dictation, the transcription of meetings, the cleanup of second thoughts, the notes when Qwen writes them. None of it calls a server, so none of it cares whether you are online.',
+        'The internet is needed a few times, and never for your voice: to download the models the first time (Parakeet is about 480 MB, once), to activate Pro, and to look for updates. After that, turn the Wi‑Fi off and forget about it.',
         'Three things are online by nature, and only if you pick them: notes written by your own Claude Code or Codex, which send the meeting’s transcript to Anthropic or OpenAI; a cloud assistant such as Claude or ChatGPT connected to your meetings, which sends what it reads to its own model; and the sync of your meetings between your Macs through iCloud (Pro).',
       ],
     },
     {
       kind: 'points',
-      h: 'Two engines, *both* on the Mac',
-      lead: 'Pick one in Settings › Dictation. Whichever you pick, it also transcribes your meetings.',
+      h: 'One engine, *on* the Mac',
+      lead: 'The same model dictates and transcribes your meetings, in every plan.',
       items: [
-        ['Apple speech recognition', 'built into macOS: nothing of ours to download, it dictates from the very first minute, in {nFree} languages. Free, for good.'],
-        ['Parakeet', 'NVIDIA’s speech model, about 480 MB once, in {nPro} European languages, including those Apple lacks, like {proOnly}. While it downloads, Apple keeps dictating.', 'pro'],
+        ['Parakeet', 'NVIDIA’s speech model, about 480 MB, downloaded once the first time you open nchova, in {nAll} European languages. Free, for good.'],
         ['Ten minutes at a time', 'up to ten minutes per dictation, three while a meeting is being transcribed; in the last 30 seconds the pill counts down.'],
       ],
     },
@@ -84,7 +83,7 @@ const offline: Guide = {
       h: 'Set it up before you lose the signal',
       steps: [
         '[Download nchova](/download?from=offline-steps) and open it. It asks for the **Microphone** and **Accessibility**, and to set **Press 🌐 key to** to **Do Nothing**, so that Fn is nchova’s and not macOS’s own dictation.',
-        'Pick your languages, up to three. Let macOS fetch them, or Parakeet, while you are still online.',
+        'Pick your languages, up to three, and let Parakeet download while you are still online.',
         'Turn the Wi‑Fi off and try it: hold **Fn**, speak, let go.',
       ],
     },
@@ -114,7 +113,7 @@ const multilingual: Guide = {
   title: 'Speak *all* your languages. It keeps up.',
   lead: 'Pick up to three languages and just talk: nchova works out which one you are speaking, sentence by sentence and even mid-sentence, and types it where your cursor is. No keyboard to switch, no setting to change, nothing sent anywhere.',
   short3: [
-    ['*{nAll}* languages', '{nFree} free with Apple’s model, {nPro} European ones with Parakeet (Pro), each counted once.'],
+    ['*{nAll}* languages', 'European ones, with Parakeet, in every plan.'],
     ['*Three* at once', 'nchova listens for all the ones you picked, and keeps the one you are speaking.'],
     ['*Mid-sentence*', '“La reunión es mañana a las diez, so please send the deck tonight” comes out as you said it.'],
   ],
@@ -164,8 +163,7 @@ const multilingual: Guide = {
       kind: 'prose',
       h: 'How it tells your languages *apart*',
       p: [
-        'With Apple’s engine, nchova runs one recogniser for each language you picked, all at once, on the same audio. When you let go, it weighs them: how sure each one was of its words, and how much its text reads like its own language. The best one is typed. When you change language partway, it makes the same choice stretch by stretch.',
-        'With Parakeet (Pro), one model knows {nPro} European languages and writes whatever it heard; nchova reads the result to tell which of yours it was.',
+        'One model, Parakeet, knows {nAll} European languages and writes whatever it heard; nchova reads the result to tell which of yours it was.',
         'The fewer languages you keep, the surer the choice: that is why three is the limit. A long stretch in the other language, or one at the end of a sentence, comes out right; two words of English between two clauses of Polish may come out as Polish. Names and terms you use in every language belong in the vocabulary.',
       ],
     },
@@ -173,8 +171,7 @@ const multilingual: Guide = {
       kind: 'points',
       h: 'The languages',
       items: [
-        ['Free, with Apple’s model', '{free}.'],
-        ['With Pro, Parakeet', '{pro}.', 'pro'],
+        ['Free, in every plan', '{all}.'],
         ['The app itself', 'nchova’s menus and settings are in English, Italian, German, French and Spanish, whichever languages you dictate in.'],
       ],
     },
@@ -183,7 +180,7 @@ const multilingual: Guide = {
       h: 'And meetings in *two languages*?',
       p: [
         'They work the same way: nchova recognises every sentence in the language it was spoken in, so a call that moves between French and English is transcribed in both. A short aside in another language is read in the meeting’s main one.',
-        'The notes are written in the language of the meeting, and you can ask about it in another: in English, Italian, French, Spanish, German, Portuguese, Dutch, Japanese, Korean or Chinese, “What did we decide?” gets its answer in the language of the question.',
+        'The notes are written in the language of the meeting, and you can ask about it in another: in English, Italian, French, Spanish, German, Portuguese or Dutch, “What did we decide?” gets its answer in the language of the question.',
       ],
     },
     {
@@ -200,9 +197,9 @@ const multilingual: Guide = {
       h: 'Questions in *every* language',
       items: [
         ['Can I mix two languages in the same sentence?', 'Yes, when each part is more than a couple of words: nchova decides stretch by stretch. A single foreign word inside a sentence is better taught to the vocabulary.'],
-        ['Which languages are free?', '{free}, with Apple’s model. Pro adds Parakeet and the languages only it knows, like {proOnly}.'],
-        ['Why at most three?', 'With Apple’s engine, every language on Automatic is one more recogniser listening to every dictation; with Parakeet, one more to tell apart. Three is where the choice stays sure and the Mac stays quick: to dictate in another, remove one of the three.'],
-        ['Does it work offline in every language?', 'Yes: both engines run on the Mac. The first time, macOS fetches a language for Apple’s engine, or nchova downloads Parakeet once.'],
+        ['Which languages are free?', 'All of them: {all}.'],
+        ['Why at most three?', 'Every language on Automatic is one more for nchova to tell apart. Three is where the choice stays sure and the Mac stays quick: to dictate in another, remove one of the three.'],
+        ['Does it work offline in every language?', 'Yes: Parakeet runs on the Mac. The first time, nchova downloads it once, about 480 MB.'],
       ],
     },
   ],
@@ -371,11 +368,11 @@ const wisprFlow: Guide = {
         ['Sent with your voice', 'With Context Awareness, on by default: the app, the text box, text on screen', 'Nothing is sent'],
         ['Your dictations', 'Cloud storage and model training on by default for Free and Pro; both can be turned off', 'On your Mac only: we have no servers'],
         ['Account', 'Required', 'None'],
-        ['Languages', '100+, one per dictation: “the dominant language wins”', '{nAll}, {nFree} of them free; up to three at once, switching mid-sentence'],
+        ['Languages', '100+, one per dictation: “the dominant language wins”', '{nAll} European ones, all free; up to three at once, switching mid-sentence'],
         ['Your words', 'Dictionary; with “auto-learn words” on, it adds words you correct', 'Vocabulary; it learns from the corrections you make right after dictating, on your Mac, and you can undo each one'],
         ['Meetings', 'Notetaker: no bot; speakers named from the invite, on Free too; transcribed and stored in Wispr’s cloud', 'No bot; transcribed on your Mac, voices told apart (Pro)'],
         ['AI assistants (MCP)', 'Hosted server, for meetings and notes', 'Local server, for meetings; never your dictation'],
-        ['Free plan', '2,000 words a week on the desktop', 'No word limit, with Apple’s model'],
+        ['Free plan', '2,000 words a week on the desktop', 'No word limit, with Parakeet'],
         ['Paid plan', 'Pro: $15 a month, or $144 a year', 'Pro: €29.99 once, up to 3 Macs'],
         ['Runs on', 'Mac, Windows, iPhone, Android', 'Mac, with Apple silicon and macOS 26'],
       ],
@@ -407,7 +404,7 @@ const wisprFlow: Guide = {
       h: 'When Wispr Flow is the *better choice*',
       p: [
         'If you dictate on Windows, an iPhone or Android as well as on the Mac, Wispr Flow follows you everywhere. nchova is a Mac app, for Macs with Apple silicon and macOS 26 or later.',
-        'If you write in a language that neither Apple nor Parakeet knows, Wispr Flow’s hundred-plus languages cover more ground. And its commands, which rewrite selected text by voice, have no counterpart in nchova, which writes what you said and never adds a word.',
+        'If you write in a language Parakeet does not know, like Japanese or Chinese, Wispr Flow’s hundred-plus languages cover more ground. And its commands, which rewrite selected text by voice, have no counterpart in nchova, which writes what you said and never adds a word.',
         'If none of that is you, the trade is simple: the same gesture, without your voice leaving the Mac, without an account, without a subscription.',
       ],
     },
@@ -425,11 +422,11 @@ const wisprFlow: Guide = {
       kind: 'faq',
       h: 'Questions, *out loud*',
       items: [
-        ['Is nchova as accurate as Wispr Flow?', 'Try it on your own voice: the trial has everything for 30 days. nchova runs Apple’s speech model or NVIDIA’s Parakeet on your Mac; Wispr Flow runs its own model in its cloud.'],
+        ['Is nchova as accurate as Wispr Flow?', 'Try it on your own voice: the trial has everything for 30 days. nchova runs NVIDIA’s Parakeet on your Mac; Wispr Flow runs its own model in its cloud.'],
         ['Do I need an account?', 'No. Download nchova and it works. Pro is a licence key that arrives by email.'],
         ['Does nchova work on Windows or an iPhone?', 'No: it is made for Macs with Apple silicon and macOS 26 or later.'],
         ['Does it work in meetings too?', 'Yes, and with no bot: nchova notices the call, transcribes it on the Mac, tells the voices apart (Pro) and writes the notes when you hang up. See [how it transcribes a Zoom call](@transcribe/zoom/).'],
-        ['What happens after the trial?', 'nchova stays free with Apple’s models: dictation, meetings, notes. Pro adds Parakeet, the voices told apart and named, the better notes and iCloud sync, for €29.99 once.'],
+        ['What happens after the trial?', 'nchova stays free: dictation, meetings, notes. Pro adds the voices told apart and named, the better notes and iCloud sync, for €29.99 once.'],
       ],
     },
   ],
@@ -478,12 +475,12 @@ const superwhisper: Guide = {
       them: 'Superwhisper',
       rows: [
         ['Where it transcribes', 'On the Mac with local models, or in the cloud (its own S1, or Deepgram’s and ElevenLabs’ models), chosen mode by mode', 'On your Mac, always'],
-        ['Free plan', 'Local Whisper models, two modes with no AI processing', 'Dictation, meetings and notes with Apple’s models'],
+        ['Free plan', 'Local Whisper models, two modes with no AI processing', 'Dictation, meetings and notes, with Parakeet and Qwen on the Mac'],
         ['Meetings', 'A meeting mode you start; the other side of the call needs Pro', 'Notices the call, asks, follows your calendar'],
         ['Who is speaking', 'Speaker separation (Pro), not used in the AI summaries', 'Voice 1, Voice 2…, named from the invitees by voice (Pro)'],
         ['Notes', 'From an AI mode, local or in the cloud', 'Written when the call ends, around your own notes'],
         ['AI assistants (MCP)', 'Local server for your dictation history (macOS)', 'Local server for your meetings; never your dictation'],
-        ['Languages', '100+, depending on the model', '{nAll}, {nFree} of them free; up to three at once, switching mid-sentence'],
+        ['Languages', '100+, depending on the model', '{nAll} European ones, all free; up to three at once, switching mid-sentence'],
         ['Rewriting', 'AI modes that format and rewrite what you said', 'Writes what you said; the cleanup can only take words out'],
         ['Paid plan', 'Pro: $8.49 a month, $84.99 a year, or $249.99 for life', 'Pro: €29.99 once, up to 3 Macs'],
         ['Runs on', 'Mac (also Intel), Windows, iPhone, Android', 'Mac, with Apple silicon and macOS 26'],
@@ -525,9 +522,9 @@ const superwhisper: Guide = {
       kind: 'faq',
       h: 'Questions, *out loud*',
       items: [
-        ['Does nchova use Parakeet too?', 'Yes: with Pro, NVIDIA’s Parakeet runs on your Mac in {nPro} European languages. Without Pro, Apple’s speech model does the work, in {nFree} languages.'],
+        ['Does nchova use Parakeet too?', 'Yes: NVIDIA’s Parakeet runs on your Mac in {nAll} European languages, in every plan.'],
         ['Does nchova work offline?', 'Yes: dictation, meetings and the notes written on the Mac work without a connection. The internet is needed to download the models the first time, to activate Pro and for updates. See [offline dictation](@dictation/offline/).'],
-        ['Can I try it before paying?', 'Thirty days with everything, no card and no account. After that it stays free with Apple’s models.'],
+        ['Can I try it before paying?', 'Thirty days with everything, no card and no account. After that it stays free.'],
         ['Is there a lifetime licence?', 'Pro is lifetime: €29.99 once, for up to 3 Macs, with every update included for as long as nchova gets updates.'],
       ],
     },
@@ -598,11 +595,11 @@ const otter: Guide = {
         ['The audio', 'Kept with the conversation, exportable as mp3', 'Never kept: only the text'],
         ['Training', 'Its privacy policy allows training on de-identified audio and transcripts', 'Nothing reaches us to train on'],
         ['Who is speaking', 'Named from voiceprints stored by Otter, shared in a workspace', 'With Pro, Voice 1, Voice 2…, named by voiceprints kept on your Mac; free, “Me” and “Others”'],
-        ['Languages', '6, one per conversation (French can switch to English)', '{nAll}, {nFree} of them free; up to three at once, sentence by sentence'],
+        ['Languages', '6, one per conversation (French can switch to English)', '{nAll} European ones, all free; up to three at once, sentence by sentence'],
         ['Dictation', 'None', 'Hold Fn, in any app'],
         ['Without internet', 'Records, and transcribes after uploading', 'Transcribes as usual'],
         ['AI assistants (MCP)', 'A server in Otter’s cloud', 'A local server, on your Mac'],
-        ['Free plan', '300 minutes a month; the first 30 minutes of each conversation; the latest 25 conversations', 'No limit, with Apple’s models'],
+        ['Free plan', '300 minutes a month; the first 30 minutes of each conversation; the latest 25 conversations', 'No limit'],
         ['Paid plan', 'Pro: $16.99 a month, or $8.33 a month billed yearly', 'Pro: €29.99 once, up to 3 Macs'],
         ['Runs on', 'Web, Mac, Windows, iPhone, Android', 'Mac, with Apple silicon and macOS 26'],
       ],
@@ -633,7 +630,7 @@ const otter: Guide = {
     {
       kind: 'demo',
       h: 'Notes, *when the call ends*',
-      lead: 'Written around what you jotted down, by the model you choose: Apple’s or Qwen on the Mac, or your own Claude Code or Codex. Then ask the meeting what was decided.',
+      lead: 'Written around what you jotted down, by the model you choose: Qwen on the Mac, or your own Claude Code or Codex. Then ask the meeting what was decided.',
       demo: { name: 'notes' },
     },
     {
@@ -708,14 +705,14 @@ const granola: Guide = {
       rows: [
         ['Bot in the call', 'None', 'None'],
         ['Where it transcribes', 'In the cloud: Deepgram, AssemblyAI', 'On your Mac'],
-        ['Who writes the notes', 'Cloud models, from OpenAI and Anthropic among others', 'Apple’s model or Qwen on the Mac, or your own Claude Code or Codex'],
+        ['Who writes the notes', 'Cloud models, from OpenAI and Anthropic among others', 'Qwen on the Mac, or your own Claude Code or Codex'],
         ['Your transcripts', 'Kept on AWS in the US until you delete them; auto-delete optional', 'On your Mac, and in your own iCloud if you turn on sync'],
         ['Training', 'Anonymised data used by default on Basic and Business, with an opt-out', 'Nothing reaches us to train on'],
         ['When it starts', 'It notifies you of the call; it starts when you click, or open the meeting’s note', 'It notices the call and asks, or starts by itself'],
         ['Who is speaking', '“Me” and “Them”; names from the call app’s participants on desktop', 'Voice 1, Voice 2…, named by voice among the invitees (Pro)'],
         ['Dictation', 'Only to ask its Chat a question', 'Hold Fn, in any app'],
         ['Without internet', 'Transcription needs a connection', 'Works the same'],
-        ['Free plan', 'Unlimited meetings; notes from the last 30 days visible', 'Unlimited, with Apple’s models; nothing hidden'],
+        ['Free plan', 'Unlimited meetings; notes from the last 30 days visible', 'Unlimited, notes included; nothing hidden'],
         ['Paid plan', 'Business: $14 per user a month, billed monthly', 'Pro: €29.99 once, up to 3 Macs'],
         ['Account', 'Google or Microsoft sign-in', 'None'],
         ['Runs on', 'Mac, Windows, iPhone, Android', 'Mac, with Apple silicon and macOS 26'],
@@ -811,11 +808,11 @@ const macwhisper: Guide = {
         ['Meetings', 'Detects the call and records it, with a live transcript (Pro; its docs call detection beta)', 'Notices the call and asks; free'],
         ['Calendar', 'Not described in its docs', 'Names the meeting after the event and lists who was invited'],
         ['Who is speaking', 'Speakers told apart (Pro)', 'Voice 1, Voice 2…, named by voice among the invitees (Pro)'],
-        ['Notes and chat', 'With your own API keys, or a local model through Ollama or LM Studio (Pro)', 'Written when the call ends: Apple’s model, free; Qwen on the Mac, or your own Claude Code or Codex (Pro)'],
+        ['Notes and chat', 'With your own API keys, or a local model through Ollama or LM Studio (Pro)', 'Written when the call ends: Qwen 4B on the Mac, free; Qwen 9B, or your own Claude Code or Codex (Pro)'],
         ['The audio', 'The recording is kept with the transcript', 'Never kept: only the text'],
-        ['Dictation', 'Basic dictation free; better quality and AI prompts in Pro', 'Hold Fn, in any app; Parakeet with Pro'],
+        ['Dictation', 'Basic dictation free; better quality and AI prompts in Pro', 'Hold Fn, in any app; Parakeet in every plan'],
         ['AI assistants (MCP)', 'No MCP server in its docs; a command-line tool for scripts and AI agents', 'A local MCP server for your meetings, free'],
-        ['Languages', 'About 100, with Whisper', '{nAll}: {nFree} free, {nPro} European ones with Pro; up to three at once, switching mid-sentence'],
+        ['Languages', 'About 100, with Whisper', '{nAll} European ones, all free; up to three at once, switching mid-sentence'],
         ['Price', 'Free; Pro €64 once (€65 at its Gumroad checkout)', 'Free; Pro €29.99 once, up to 3 Macs'],
         ['Runs on', 'macOS 15 or later, Apple silicon or Intel; a separate app on iPhone and iPad', 'macOS 26 or later, Apple silicon'],
       ],
@@ -830,7 +827,7 @@ const macwhisper: Guide = {
     {
       kind: 'demo',
       h: 'Notes, *with no keys* to paste',
-      lead: 'nchova writes the notes with Apple’s model on the Mac, or with Qwen, which it downloads and runs for you, or with your own Claude Code or Codex, signed in with your subscription. No API key to buy or paste.',
+      lead: 'nchova writes the notes with Qwen, which it downloads and runs on the Mac for you, or with your own Claude Code or Codex, signed in with your subscription. No API key to buy or paste.',
       demo: { name: 'notes' },
     },
     {
@@ -846,10 +843,10 @@ const macwhisper: Guide = {
       kind: 'faq',
       h: 'Questions, *out loud*',
       items: [
-        ['Can nchova transcribe an audio file?', 'Yes, one audio or video file at a time, up to four hours: choose **Transcribe a File…** in the menu bar, drop it on the **Meetings** window, or use **Open With › nchova** in the Finder. It is in the free version too, with Apple’s models. For a batch of files or a YouTube link, MacWhisper is made for it.'],
-        ['Do both use Parakeet?', 'Yes: both can run NVIDIA’s Parakeet on the Mac with Pro. nchova uses it for dictation and meetings alike, in {nPro} European languages.'],
-        ['Does nchova need an API key for the notes?', 'No. Apple’s model and Qwen run on the Mac; Claude Code and Codex use your own subscription, signed in once. No key passes through nchova.'],
-        ['Can I try it first?', 'Thirty days with everything, no card and no account. Then it stays free with Apple’s models.'],
+        ['Can nchova transcribe an audio file?', 'Yes, one audio or video file at a time, up to four hours: choose **Transcribe a File…** in the menu bar, drop it on the **Meetings** window, or use **Open With › nchova** in the Finder. It is in the free version too. For a batch of files or a YouTube link, MacWhisper is made for it.'],
+        ['Do both use Parakeet?', 'Yes: both run NVIDIA’s Parakeet on the Mac. nchova uses it for dictation and meetings alike, in {nAll} European languages, in every plan.'],
+        ['Does nchova need an API key for the notes?', 'No. Qwen runs on the Mac; Claude Code and Codex use your own subscription, signed in once. No key passes through nchova.'],
+        ['Can I try it first?', 'Thirty days with everything, no card and no account. Then it stays free.'],
       ],
     },
   ],
@@ -911,7 +908,7 @@ const zoom: Guide = {
   short3: [
     ['*Any* Zoom call', 'yours or someone else’s, on a free plan or a paid one: if you can hear it, nchova can transcribe it.'],
     ['*No* bot', 'nobody joins the meeting. nchova listens from your Mac, in the Zoom app or in the browser.'],
-    ['Free', 'transcripts and notes with Apple’s models are free; Pro adds the voices told apart, Parakeet and better notes.'],
+    ['Free', 'transcripts and notes are free; Pro adds the voices told apart and better notes.'],
   ],
   blocks: [
     {
@@ -988,7 +985,7 @@ const meet: Guide = {
   short3: [
     ['*Any* Meet', 'free Gmail or Workspace, host or guest: if you can hear the call, nchova transcribes it.'],
     ['*No* extension', 'nchova recognises a Meet call by the browser window’s title, and asks.'],
-    ['*{nAll}* languages', '{nFree} free with Apple’s model, {nPro} European ones with Pro; a call that switches between two of yours is transcribed in both.'],
+    ['*{nAll}* languages', 'European ones, all free; a call that switches between two of yours is transcribed in both.'],
   ],
   blocks: [
     {
@@ -1002,7 +999,7 @@ const meet: Guide = {
       h: 'What Meet gives you, *and to whom*',
       p: [
         'Meet’s transcripts need a Workspace edition from Business Standard up, or Workspace Individual, and cover eight languages. They are started by the host, or by someone in the host’s organisation, and saved to the organiser’s Drive. Gemini’s “Take notes for me” needs an eligible Workspace or Google AI plan on the organiser’s side, and one language per meeting. Everyone in the call sees an icon while either runs.',
-        'A free Gmail account gets neither, and a guest from another company cannot start them. nchova does not need Meet’s permission: it transcribes what your Mac plays and what your microphone hears, in {nFree} languages free, or {nPro} European ones with Pro.',
+        'A free Gmail account gets neither, and a guest from another company cannot start them. nchova does not need Meet’s permission: it transcribes what your Mac plays and what your microphone hears, in {nAll} European languages, free.',
       ],
     },
     {
@@ -1055,7 +1052,7 @@ const teams: Guide = {
   lead: 'In Teams, transcription depends on the organiser’s company and its policies; a guest from outside cannot start it, and the AI recap needs a Teams Premium or Copilot licence. nchova transcribes any Teams call from your Mac, in the app or in the browser: no bot, no licence, and the audio never leaves your Mac.',
   short3: [
     ['*Any* Teams call', 'work or personal, organiser or guest: if you can hear it, nchova transcribes it.'],
-    ['*No* licence', 'no Premium, no Copilot: notes written on the Mac, free with Apple’s model.'],
+    ['*No* licence', 'no Premium, no Copilot: notes written on the Mac, free.'],
     ['*Yours*', 'the transcript is on your Mac, not in the organiser’s OneDrive.'],
   ],
   blocks: [
@@ -1093,7 +1090,7 @@ const teams: Guide = {
     {
       kind: 'demo',
       h: 'The recap, *without Copilot*',
-      lead: 'Notes and next steps written when the call ends, by Apple’s model on the Mac, by Qwen, or by your own Claude Code or Codex. Then ask the meeting what you have to do.',
+      lead: 'Notes and next steps written when the call ends, by Qwen on the Mac, or by your own Claude Code or Codex. Then ask the meeting what you have to do.',
       demo: { name: 'notes' },
     },
     {
@@ -1124,14 +1121,14 @@ const dragon: Guide = {
   short: 'Dragon',
   metaTitle: 'A Dragon for Mac alternative, offline, in any app — nchova',
   description:
-    'Dragon for Mac was discontinued in 2018. nchova dictates into any Mac app, offline, with your own vocabulary: free with Apple’s model, or Pro at €29.99 once.',
+    'Dragon for Mac was discontinued in 2018. nchova dictates into any Mac app, offline, with your own vocabulary: free, or Pro at €29.99 once.',
   kicker: 'nchova vs Dragon',
   title: 'Dragon left the Mac. *Dictation didn’t.*',
   lead: 'Nuance stopped selling Dragon for Mac on 22 October 2018 and has not updated it since; today’s Dragon runs on Windows. nchova is dictation for the Mac you have now: hold Fn and speak into any app, offline, with names and terms written your way. What it does not do is drive the Mac by voice: for that, macOS has Voice Control.',
   short3: [
     ['*Any* app', 'Word, Pages, Mail, a form in the browser, the terminal: the text arrives where the cursor is.'],
     ['*On* the Mac', 'speech turns into text on the Mac itself, offline: no account, nothing uploaded.'],
-    ['*€29.99* once', 'for Pro, on up to three Macs; or free for good with Apple’s speech model.'],
+    ['*€29.99* once', 'for Pro, on up to three Macs; dictation stays free for good.'],
   ],
   blocks: [
     {
@@ -1178,7 +1175,7 @@ const dragon: Guide = {
         ['Dictation', 'Live, and from recorded audio files', 'Live in any Mac app, and from audio or video files up to four hours'],
         ['Voice commands', 'Custom commands and macros, editing and formatting by voice', 'None: for commands, macOS Voice Control'],
         ['Your words', 'Custom words and word lists; Dragon Legal has a legal vocabulary built in', '**Settings › Vocabulary**, with how the engine hears each word; it also learns from the corrections you make right after dictating'],
-        ['Price', 'Not listed: Nuance’s page asks you to get in touch', 'Free with Apple’s model; Pro €29.99 once, up to 3 Macs'],
+        ['Price', 'Not listed: Nuance’s page asks you to get in touch', 'Free; Pro €29.99 once, up to 3 Macs'],
       ],
     },
     {
@@ -1186,11 +1183,11 @@ const dragon: Guide = {
       h: 'Coming *from Dragon*',
       lead: 'What works the way you are used to, and what works differently.',
       items: [
-        ['No training', 'nothing to read aloud before you start: nchova types from the first sentence, with Apple’s model or NVIDIA’s Parakeet.'],
+        ['No training', 'nothing to read aloud before you start: nchova types from the first sentence, with NVIDIA’s Parakeet.'],
         ['Your words', 'in **Settings › Vocabulary**: names, acronyms, terms of your trade, and how the engine hears them.'],
         ['No commands', 'you do not say “comma”, “new paragraph” or “select that”: the punctuation is written for you, and you correct with the keyboard.'],
-        ['Second thoughts', '“Friday, no wait, Monday” becomes “Monday”, once you turn the cleanup on in **Settings › Dictation**, with Apple Intelligence on. It only takes words out, never adds any.'],
-        ['Languages', '{nAll}, up to three at once, sentence by sentence: {nFree} free with Apple’s model, {nPro} European ones with Parakeet (Pro).'],
+        ['Second thoughts', '“Friday, no wait, Monday” becomes “Monday”, once you turn the cleanup on in **Settings › Dictation**. It only takes words out, never adds any.'],
+        ['Languages', '{nAll} European ones, all free, up to three at once, sentence by sentence.'],
       ],
     },
     {
@@ -1228,7 +1225,7 @@ const dragon: Guide = {
         ['Can I dictate punctuation?', 'You do not need to: nchova writes the punctuation from the way you speak. There are no spoken commands.'],
         ['Does it work in Word?', 'Yes, and in any other app: the text arrives where the cursor is, in Word, Pages, Google Docs in the browser, Mail or the terminal. With nowhere to type, it waits on the clipboard.'],
         ['Is it private enough for legal or medical work?', 'Your voice turns into text on the Mac and is never uploaded: nchova has no online mode for dictation. Whether that meets the rules of your profession is for you, or your firm, to judge.'],
-        ['Can I try it first?', 'Thirty days with everything, no card and no account. Then it stays free with Apple’s model.'],
+        ['Can I try it first?', 'Thirty days with everything, no card and no account. Then dictation stays free.'],
       ],
     },
   ],
@@ -1259,7 +1256,7 @@ const noBot: Guide = {
   short3: [
     ['*No* bot', 'nothing joins the meeting: nchova hears what your Mac plays and what your microphone hears, in any call app.'],
     ['*No* upload', 'the transcript is written on your Mac and the audio is never kept. The notes too, unless you choose your own Claude Code or Codex.'],
-    ['Free', 'transcripts and notes with Apple’s models, with no limit on minutes or meetings. Pro, €29.99 once, tells the voices apart and writes better notes.'],
+    ['Free', 'transcripts and notes, with no limit on minutes or meetings. Pro, €29.99 once, tells the voices apart and writes better notes.'],
   ],
   blocks: [
     {
@@ -1327,8 +1324,8 @@ const noBot: Guide = {
       h: 'Who writes *the notes*',
       lead: 'You choose, in **Settings › Notes**. Only the last one leaves the Mac, and only if you pick it.',
       items: [
-        ['Apple Intelligence', 'on the Mac, free: short notes, the topics and the decisions.'],
-        ['Qwen3.5 4B or 9B', 'on the Mac too, downloaded once (2.7 or 5.7 GB): better notes, and nothing leaves the Mac.', 'pro'],
+        ['Qwen3.5 4B', 'on the Mac, downloaded once (2.7 GB), free: the topics, the decisions and who does what, and nothing leaves the Mac.'],
+        ['Qwen3.5 9B', 'on the Mac too (5.7 GB, 16 GB of RAM): better notes, still on the Mac.', 'pro'],
         ['Your Claude Code or Codex', 'the best notes, in seconds, with your own subscription: the transcript, never the audio, goes to Anthropic or OpenAI.', 'pro'],
       ],
     },
@@ -1363,7 +1360,7 @@ const noBot: Guide = {
       h: 'Questions, *out loud*',
       items: [
         ['Do the others know nchova is transcribing?', 'Nothing appears in the call, because nchova is not in it. Where the law, or your company, asks you to, tell the people you are talking to that you are transcribing.'],
-        ['Is it really free?', 'Yes: transcripts and notes with Apple’s models, in {nFree} languages, with no limit on minutes or meetings. Pro, €29.99 once, adds the voices told apart, Parakeet’s {nPro} European languages and better notes.'],
+        ['Is it really free?', 'Yes: transcripts and notes, in {nAll} languages, with no limit on minutes or meetings. Pro, €29.99 once, adds the voices told apart and better notes.'],
         ['Can it take notes in a meeting I am not in?', 'No. nchova transcribes what your Mac hears, so you, or your Mac, have to be in the call. A bot can attend for you; nchova cannot.'],
         ['Which call apps does it work with?', 'Zoom, Google Meet, Microsoft Teams, Slack, FaceTime, Webex and calls in the browser; any other call starts from the menu bar. See [Zoom](@transcribe/zoom/), [Google Meet](@transcribe/google-meet/) and [Teams](@transcribe/teams/).'],
         ['Can I ask Claude or ChatGPT about my meetings?', 'Yes: nchova’s MCP server runs on your Mac and connects with one click. See [meetings in your assistant](@mcp/).'],
@@ -1428,10 +1425,10 @@ const audioFiles: Guide = {
     'Turn recordings into text on your Mac: voice memos, WhatsApp voice messages, interviews, lectures and videos up to four hours. Free, offline, nothing uploaded.',
   kicker: 'audio to text',
   title: 'Drop a recording. *Get the words.*',
-  lead: 'A memo from your iPhone, a WhatsApp voice message, an interview, a lecture, the sound of a video: drop it on nchova and it is transcribed on your Mac, then summed up in notes. Nothing is uploaded, no minutes are counted, and it is free with Apple’s speech model.',
+  lead: 'A memo from your iPhone, a WhatsApp voice message, an interview, a lecture, the sound of a video: drop it on nchova and it is transcribed on your Mac, then summed up in notes. Nothing is uploaded, no minutes are counted, and it is free.',
   short3: [
     ['Up to *four hours*', 'audio or video, one file at a time: drop several and they wait their turn.'],
-    ['*Free*, on the Mac', 'with Apple’s speech model, in {nFree} languages: no account, no upload, no limit on how many.'],
+    ['*Free*, on the Mac', 'with Parakeet, in {nAll} languages: no account, no upload, no limit on how many.'],
     ['Then *notes*', 'the topics and what was decided, written when the file ends, and a chat to ask it questions.'],
   ],
   blocks: [
@@ -1477,7 +1474,7 @@ const audioFiles: Guide = {
               ['Voice 1 · 0:14', 'Can you pick up Giulia on the way? Her car’s at the garage.'],
             ],
             notes: [['Saturday', ['Dinner at Marco’s at eight; bring dessert and drinks.', 'Pick up Giulia on the way.']]],
-            caption: 'A WhatsApp voice message: its name said nothing, so the Mac’s own model titled it.',
+            caption: 'A WhatsApp voice message: its name said nothing, so the notes model titled it.',
           },
           {
             tab: 'Video',
@@ -1533,7 +1530,7 @@ const audioFiles: Guide = {
       h: 'Each file becomes *a meeting*',
       lead: 'In the **Meetings** window, like your calls: under the day it was recorded, with its transcript, its notes and its chat.',
       items: [
-        ['Its title', 'the file’s name. When the name says nothing, like “New Recording 12” or WhatsApp’s, the Mac’s own model gives it one from what was said, with Apple Intelligence on.'],
+        ['Its title', 'the file’s name. When the name says nothing, like “New Recording 12” or WhatsApp’s, the model that writes the notes gives it one from what was said.'],
         ['Its date', 'when it was recorded, taken from the file itself: a memo from Tuesday goes under Tuesday.'],
         ['The voices', 'told apart, Voice 1, Voice 2…, and named with a click.', 'pro'],
         ['The notes', 'the topics and what was decided, by the model you choose, as after a call. Then ask: “What did she say about the prices?”'],
@@ -1545,7 +1542,7 @@ const audioFiles: Guide = {
       h: 'Lectures and interviews, *written out*',
       p: [
         'A two-hour lecture or a long interview is just a longer file: nchova reads it on the Mac, at its own pace, while you do something else. If you record a meeting or start a long dictation in the meantime, the file waits and picks up again when you are done.',
-        'With Pro, the voices are told apart, so the lecturer and the questions from the room, or you and the person you interviewed, are not one block of text. With {nPro} European languages from Parakeet, a lecture in Polish or Dutch is transcribed too.',
+        'With Pro, the voices are told apart, so the lecturer and the questions from the room, or you and the person you interviewed, are not one block of text. With Parakeet’s {nAll} European languages, a lecture in Polish or Dutch is transcribed too.',
         'Next time, you can skip the recording: with the Mac on the desk, nchova transcribes a lecture or a meeting in the room as it happens, offline.',
       ],
     },
@@ -1563,11 +1560,11 @@ const audioFiles: Guide = {
       kind: 'faq',
       h: 'Questions about *files*',
       items: [
-        ['Is it really free?', 'Yes. Transcribing files is in the free version, with Apple’s speech model, in {nFree} languages, with no limit on how many. Pro adds the voices told apart, Parakeet’s {nPro} European languages and better notes.'],
+        ['Is it really free?', 'Yes. Transcribing files is in the free version, in {nAll} languages, with no limit on how many. Pro adds the voices told apart and better notes.'],
         ['Is my recording uploaded anywhere?', 'No. The file is read and transcribed on your Mac, and stays where it was: nchova copies nothing. Only if you choose your own Claude Code or Codex to write the notes does the transcript, not the audio, go to Anthropic or OpenAI.'],
         ['How do I get a WhatsApp voice message onto the Mac?', 'On the iPhone, share it from WhatsApp with AirDrop: it reaches the Mac as a file. Then drop it on the **Meetings** window.'],
         ['How long can a file be?', 'Up to four hours. Drop several and they are transcribed one after another.'],
-        ['Which languages?', '{nAll}: {nFree} free with Apple’s model, {nPro} European ones with Parakeet (Pro). A recording that switches between two of your languages is transcribed in both.'],
+        ['Which languages?', '{nAll} European ones, all free, with Parakeet. A recording that switches between two of your languages is transcribed in both.'],
         ['Can I play the audio back next to the transcript?', 'Not in nchova: it keeps the words, and your file stays yours, where it was. For a transcript you correct while listening, MacWhisper is made for that.'],
       ],
     },
