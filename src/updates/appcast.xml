@@ -8,6 +8,70 @@
     <description>Aggiornamenti di nchova</description>
     <language>it</language>
     <item>
+      <title>nchova 1.5.0</title>
+      <pubDate>Thu, 10 Dec 2026 21:04:29 +0000</pubDate>
+      <sparkle:version>573</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="it" sparkle:format="markdown"><![CDATA[- Un motore solo, per tutti: Parakeet trascrive dettature e meeting in 25 lingue europee, gratis in ogni piano. I modelli di Apple non servono più, e nemmeno Apple Intelligence. Se non l'avevi, Parakeet si scarica da solo alla prima dettatura (circa 480 MB).
+- Le note gratuite le scrive Qwen 4B, sul tuo Mac: si scarica una volta (2,7 GB) alla prima nota. Pro tiene Qwen 9B, Claude Code e Codex, le voci e la sync.
+- Giapponese, coreano, cinese e cantonese non si trascrivono più: erano lingue dei soli modelli di Apple.
+- Le auto-correzioni le capisce il modello sul Mac: «ci vediamo martedì, anzi no, mercoledì» diventa «ci vediamo mercoledì». Quando un «anzi» o uno «scusa» non corregge niente, la frase resta com'è.
+- Il Vocabolario sbaglia meno fra parole che si somigliano: se «cash» era «cache» lo decide il modello sul Mac, leggendo la frase intera.
+- Le impronte delle voci arrivano agli altri tuoi Mac attraverso iCloud (Pro), con l'interruttore «Includi le voci», spento finché non lo accendi. Una persona dimenticata su un Mac resta dimenticata anche sugli altri.
+- «Entra e trascrivi» apre il link di Zoom, Teams e Webex per intero: Zoom non chiede più il codice e Teams trova la riunione.
+- Un meeting senza evento di calendario prende il titolo da chi scrive le note.
+- Nella chat su un meeting, quando correggi un nome o un fatto vale quello che dici tu, non il transcript.
+- Un'installazione nuova parte con l'inglese: le tue lingue le aggiungi nel primo avvio, fino a tre. Chi aggiorna tiene le sue.
+- Meno scelte nelle Impostazioni: via il selettore del motore, e «Pulizia e AI» diventa «Pulizia».]]></description>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[- One engine, for everyone: Parakeet transcribes dictation and meetings in 25 European languages, free in every plan. Apple's models are no longer needed, and neither is Apple Intelligence. If you didn't have it, Parakeet downloads by itself at your first dictation (about 480 MB).
+- The free notes are written by Qwen 4B, on your Mac: it downloads once (2.7 GB) at your first note. Pro keeps Qwen 9B, Claude Code and Codex, voices and sync.
+- Japanese, Korean, Chinese and Cantonese are no longer transcribed: only Apple's models knew them.
+- Second thoughts are understood by the model on your Mac: “see you Tuesday, no wait, Wednesday” becomes “see you Wednesday”. When an “actually” or a “sorry” corrects nothing, the sentence stays as you said it.
+- The Vocabulary gets fewer look-alike words wrong: whether “cash” was “cache” is decided by the model on your Mac, reading the whole sentence.
+- Voiceprints reach your other Macs through iCloud (Pro), with the “Include Voices” switch, off until you turn it on. Someone you forget on one Mac stays forgotten on the others.
+- “Join & transcribe” opens the Zoom, Teams and Webex link whole: Zoom no longer asks for the passcode and Teams finds the meeting.
+- A meeting with no calendar event gets its title from whoever writes the notes.
+- In the chat about a meeting, when you correct a name or a fact, what you say wins over the transcript.
+- A new install starts with English: you add your languages on first launch, up to three. If you are updating, yours stay.
+- Fewer choices in Settings: the engine picker is gone, and “Cleanup & AI” is now “Cleanup”.]]></description>
+      <description xml:lang="fr" sparkle:format="markdown"><![CDATA[- Un seul moteur, pour tout le monde : Parakeet transcrit dictées et réunions dans 25 langues européennes, gratuitement dans chaque formule. Les modèles d’Apple ne sont plus nécessaires, Apple Intelligence non plus. Si vous ne l’aviez pas, Parakeet se télécharge tout seul à la première dictée (environ 480 Mo).
+- Les notes gratuites sont rédigées par Qwen 4B, sur votre Mac : il se télécharge une fois (2,7 Go) à la première note. Pro garde Qwen 9B, Claude Code et Codex, les voix et la synchro.
+- Le japonais, le coréen, le chinois et le cantonais ne sont plus transcrits : seuls les modèles d’Apple les connaissaient.
+- Les reprises sont comprises par le modèle sur votre Mac : « on se voit mardi, ah non, mercredi » devient « on se voit mercredi ». Quand un « enfin » ou un « pardon » ne corrige rien, la phrase reste telle que vous l’avez dite.
+- Le Vocabulaire se trompe moins entre des mots qui se ressemblent : c’est le modèle sur votre Mac qui décide si « cash » était « cache », en lisant toute la phrase.
+- Les empreintes vocales arrivent sur vos autres Mac via iCloud (Pro), avec l’interrupteur « Inclure les voix », désactivé tant que vous ne l’activez pas. Une personne oubliée sur un Mac le reste sur les autres.
+- « Rejoindre et transcrire » ouvre le lien Zoom, Teams ou Webex en entier : Zoom ne demande plus le code et Teams trouve la réunion.
+- Une réunion sans événement de calendrier reçoit son titre de celui qui rédige les notes.
+- Dans le chat sur une réunion, quand vous corrigez un nom ou un fait, c’est ce que vous dites qui compte, pas la transcription.
+- Une nouvelle installation démarre en anglais : vous ajoutez vos langues au premier lancement, jusqu’à trois. Si vous mettez à jour, vous gardez les vôtres.
+- Moins de choix dans les Réglages : le sélecteur de moteur disparaît, et « Nettoyage et IA » devient « Nettoyage ».]]></description>
+      <description xml:lang="de" sparkle:format="markdown"><![CDATA[- Eine Engine für alle: Parakeet transkribiert Diktate und Meetings in 25 europäischen Sprachen, kostenlos in jedem Plan. Apples Modelle braucht es nicht mehr, Apple Intelligence auch nicht. Falls du es noch nicht hattest, lädt sich Parakeet beim ersten Diktat von selbst (etwa 480 MB).
+- Die kostenlosen Notizen schreibt Qwen 4B auf deinem Mac: Es wird einmal geladen (2,7 GB), bei der ersten Notiz. Pro behält Qwen 9B, Claude Code und Codex, Stimmen und Sync.
+- Japanisch, Koreanisch, Chinesisch und Kantonesisch werden nicht mehr transkribiert: Nur Apples Modelle konnten sie.
+- Selbstkorrekturen versteht das Modell auf deinem Mac: Aus „wir sehen uns Dienstag, nein, Mittwoch“ wird „wir sehen uns Mittwoch“. Wenn ein „eigentlich“ oder ein „sorry“ nichts korrigiert, bleibt der Satz, wie du ihn gesagt hast.
+- Das Vokabular irrt sich seltener bei ähnlich klingenden Wörtern: Ob „cash“ „Cache“ war, entscheidet das Modell auf deinem Mac und liest dafür den ganzen Satz.
+- Stimmprofile kommen über iCloud auf deine anderen Macs (Pro), mit dem Schalter „Stimmen einbeziehen“, der aus ist, bis du ihn einschaltest. Wen du auf einem Mac vergessen lässt, der bleibt auch auf den anderen vergessen.
+- „Beitreten & transkribieren“ öffnet den Link von Zoom, Teams und Webex vollständig: Zoom fragt nicht mehr nach dem Kenncode und Teams findet das Meeting.
+- Ein Meeting ohne Kalendereintrag bekommt seinen Titel von dem, der die Notizen schreibt.
+- Im Chat zu einem Meeting gilt, was du sagst, wenn du einen Namen oder eine Tatsache korrigierst, nicht das Transkript.
+- Eine neue Installation startet mit Englisch: Deine Sprachen fügst du beim ersten Start hinzu, bis zu drei. Wer aktualisiert, behält seine.
+- Weniger Auswahl in den Einstellungen: Die Engine-Auswahl ist weg, und „Bereinigung und KI“ heißt jetzt „Bereinigung“.]]></description>
+      <description xml:lang="es" sparkle:format="markdown"><![CDATA[- Un solo motor, para todos: Parakeet transcribe dictados y reuniones en 25 idiomas europeos, gratis en todos los planes. Los modelos de Apple ya no hacen falta, y Apple Intelligence tampoco. Si no lo tenías, Parakeet se descarga solo en el primer dictado (unos 480 MB).
+- Las notas gratuitas las escribe Qwen 4B, en tu Mac: se descarga una vez (2,7 GB) con la primera nota. Pro mantiene Qwen 9B, Claude Code y Codex, las voces y la sincronización.
+- El japonés, el coreano, el chino y el cantonés ya no se transcriben: solo los conocían los modelos de Apple.
+- Las rectificaciones las entiende el modelo de tu Mac: «nos vemos el martes, no, espera, el miércoles» pasa a ser «nos vemos el miércoles». Cuando un «o sea» o un «perdón» no corrige nada, la frase se queda como la dijiste.
+- El Vocabulario se equivoca menos entre palabras parecidas: si «cash» era «caché» lo decide el modelo de tu Mac, leyendo la frase entera.
+- Las huellas de voz llegan a tus otros Mac a través de iCloud (Pro), con el interruptor «Incluir las voces», apagado hasta que lo actives. Una persona olvidada en un Mac sigue olvidada en los demás.
+- «Unirse y transcribir» abre el enlace de Zoom, Teams y Webex entero: Zoom ya no pide el código y Teams encuentra la reunión.
+- Una reunión sin evento de calendario recibe su título de quien escribe las notas.
+- En el chat sobre una reunión, cuando corriges un nombre o un dato, vale lo que dices tú, no la transcripción.
+- Una instalación nueva empieza con el inglés: añades tus idiomas en el primer arranque, hasta tres. Si actualizas, conservas los tuyos.
+- Menos opciones en Ajustes: desaparece el selector de motor, y «Limpieza e IA» pasa a ser «Limpieza».]]></description>
+      <enclosure url="https://github.com/FixItAgainTonic/nchova-web/releases/download/v1.5.0/Nchova.dmg" length="21835148" type="application/octet-stream" sparkle:edSignature="uVclu2RZ78InDrBJkEnTFUbpRBuCaqHGh9ZNNcdruPtM2zJj4dDIF9CKLnPDIrfBJlV8Px6JHXDugnKC8+v5Bg=="/>
+    </item>
+    <item>
       <title>nchova 1.4.4</title>
       <pubDate>Mon, 30 Nov 2026 13:17:28 +0000</pubDate>
       <sparkle:version>564</sparkle:version>
