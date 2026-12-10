@@ -1599,10 +1599,6 @@
   cursor: help;
 }
 
-.langs__codes--pro {
-  color: var(--violet-ink);
-}
-
 /* ---------- The guides, listed in the footer of every page ---------- */
 
 .footer__guides {

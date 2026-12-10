@@ -72,7 +72,7 @@ const it = {
       ['A mani libere', 'tenendo Fn premi Spazio e lascia: parli fino a dieci minuti, poi un tocco di Fn e il testo arriva. «Ehm» e «uh» restano fuori.'],
       ['Parakeet', 'il modello vocale di NVIDIA, sul tuo Mac, in {nPro} lingue europee.', 'pro'],
     ],
-    languages: { title: 'Lingue', free: 'Gratis', pro: 'Pro aggiunge' },
+    languages: { title: 'Lingue', free: 'Gratis, in ogni piano' },
     demo: {
       app: 'Note',
       doc: 'Lancio',

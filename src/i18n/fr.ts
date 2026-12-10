@@ -72,7 +72,7 @@ const fr: Dict = {
       ['Mains libres', 'en maintenant Fn, appuyez sur Espace et lâchez : parlez jusqu’à dix minutes, puis une pression sur Fn et le texte arrive. Les « euh » disparaissent.'],
       ['Parakeet', 'le modèle vocal de NVIDIA, sur votre Mac, en {nPro} langues européennes.', 'pro'],
     ],
-    languages: { title: 'Langues', free: 'Gratuit', pro: 'Pro ajoute' },
+    languages: { title: 'Langues', free: 'Gratuites, dans chaque offre' },
     demo: {
       app: 'Notes',
       doc: 'Lancement',
