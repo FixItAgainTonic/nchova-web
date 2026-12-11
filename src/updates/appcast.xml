@@ -8,6 +8,25 @@
     <description>Aggiornamenti di nchova</description>
     <language>it</language>
     <item>
+      <title>nchova 1.5.1</title>
+      <pubDate>Fri, 11 Dec 2026 08:52:39 +0000</pubDate>
+      <sparkle:version>575</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="it" sparkle:format="markdown"><![CDATA[- Qwen 4B, il modello che gira sul tuo Mac, si scarica da solo all'avvio (2,7 GB, una volta), come il modello vocale. Prima arrivava solo con la prima nota scritta da lui: chi fa scrivere le note a Claude Code o Codex restava senza le auto-correzioni col modello e senza il suo aiuto nel Vocabolario.
+- Se lo togli da Impostazioni › Note, o ne fermi il download, non torna da solo.]]></description>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[- Qwen 4B, the model that runs on your Mac, now downloads by itself at launch (2.7 GB, once), like the speech model. Before, it only came with the first note it wrote: if Claude Code or Codex writes your notes, you were left without the model for second thoughts and without its help in the Vocabulary.
+- If you remove it in Settings › Notes, or stop its download, it does not come back by itself.]]></description>
+      <description xml:lang="fr" sparkle:format="markdown"><![CDATA[- Qwen 4B, le modèle qui tourne sur votre Mac, se télécharge désormais tout seul au lancement (2,7 Go, une fois), comme le modèle vocal. Avant, il n’arrivait qu’avec la première note qu’il rédigeait : si Claude Code ou Codex rédige vos notes, vous restiez sans le modèle pour les reprises et sans son aide dans le Vocabulaire.
+- Si vous le supprimez dans Réglages › Notes, ou si vous arrêtez son téléchargement, il ne revient pas tout seul.]]></description>
+      <description xml:lang="de" sparkle:format="markdown"><![CDATA[- Qwen 4B, das Modell, das auf deinem Mac läuft, lädt sich jetzt beim Start von selbst (2,7 GB, einmal), wie das Sprachmodell. Bisher kam es erst mit der ersten Notiz, die es schrieb: Wer seine Notizen von Claude Code oder Codex schreiben lässt, blieb ohne das Modell für Selbstkorrekturen und ohne seine Hilfe im Vokabular.
+- Wenn du es in Einstellungen › Notizen entfernst oder den Download stoppst, kommt es nicht von selbst zurück.]]></description>
+      <description xml:lang="es" sparkle:format="markdown"><![CDATA[- Qwen 4B, el modelo que funciona en tu Mac, ahora se descarga solo al arrancar (2,7 GB, una vez), igual que el modelo de voz. Antes solo llegaba con la primera nota que escribía: si tus notas las escribe Claude Code o Codex, te quedabas sin el modelo para las rectificaciones y sin su ayuda en el Vocabulario.
+- Si lo quitas en Ajustes › Notas, o detienes su descarga, no vuelve solo.]]></description>
+      <enclosure url="https://github.com/FixItAgainTonic/nchova-web/releases/download/v1.5.1/Nchova.dmg" length="21836172" type="application/octet-stream" sparkle:edSignature="mtoSKRQCQdnp1dy2AGx/0HEypwislpPwKrSY/dwo0dsOY4hKBpj+bIKOhu6Eg8f4ZLuEYZkCLMGxHgCT3EVLCA=="/>
+    </item>
+    <item>
       <title>nchova 1.5.0</title>
       <pubDate>Thu, 10 Dec 2026 21:04:29 +0000</pubDate>
       <sparkle:version>573</sparkle:version>
