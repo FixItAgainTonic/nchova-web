@@ -9,6 +9,7 @@ import Meeting from './demos/Meeting.astro';
 import Voices from './demos/Voices.astro';
 import Notes from './demos/Notes.astro';
 import Assistants from './demos/Assistants.astro';
+import Prepare from './demos/Prepare.astro';
 import Writers from './Writers.astro';
 import Languages from './Languages.astro';
 import Apps from './Apps.astro';
@@ -47,6 +48,9 @@ const t = dicts[Astro.props.lang];
     <Feature {...t.assistants} num="05">
       <Assistants t={t} />
       <Apps slot="after" t={t} />
+    </Feature>
+    <Feature {...t.prepare} num="06" flip>
+      <Prepare t={t} />
     </Feature>
     <Privacy t={t} />
     <Price t={t} />

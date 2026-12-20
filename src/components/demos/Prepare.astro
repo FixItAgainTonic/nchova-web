@@ -1,0 +1,168 @@
+---
+// Preparing a meeting: the assistant's window, where it finds tomorrow's meeting through nchova's MCP server and leaves
+// a brief on it; the Meetings window on "Coming up", where the brief is in the meeting's Context with a PDF dragged from
+// the desktop and a note; then the call, and the pill's chat answering from all of it. Every label is the app's own.
+import Mark from '../Mark.astro';
+import Dock from './Dock.astro';
+import { json } from '../../lib/json';
+import type { Dict } from '../../i18n';
+
+interface Props {
+  t: Dict;
+}
+const { t } = Astro.props;
+const d = t.prepare.demo;
+const doc = (
+  '<svg viewBox="0 0 16 16"><path d="M4 1.5h5.5L13 5v9.5H4z"></path><path d="M9.5 1.5V5H13"></path></svg>'
+);
+---
+
+<div class="pr" data-prepare>
+  <script type="application/json" data-script set:html={json(d)} />
+  <div class="stage stage--desk" aria-hidden="true">
+    <div class="stage__in">
+      <div class="menubar">
+        <span class="menubar__left"></span>
+        <span class="menubar__right">
+          <span class="menubar__item"><Mark class="menubar__mark" /> <span class="pr__mbtext">{d.menubar}</span></span>
+          <span class="menubar__clock" data-clock>{d.clock}</span>
+        </span>
+      </div>
+
+      <div class="call">
+        {
+          t.meeting.demo.tiles.map((name, i) => (
+            <div class="call__tile" data-tile={i === 3 ? 'me' : name}>
+              <span class="call__face">{name[0]}</span>
+              <span class="call__name">{name}</span>
+            </div>
+          ))
+        }
+      </div>
+
+      <div class="pr__file" data-file>
+        <svg viewBox="0 0 32 40"><path d="M3 1h19l8 8v28a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="#c9c9cf"></path><path d="M22 1v7a1 1 0 0 0 1 1h7" fill="#ececf1" stroke="#c9c9cf"></path><path d="M7 13h12M7 16.5h17M7 20h14" stroke="#d6d6dc" stroke-width="1.4"></path><rect x="5" y="25" width="22" height="9" rx="1.5" fill="#e5484d"></rect><text x="16" y="32" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" font-family="-apple-system, system-ui, sans-serif">PDF</text></svg>
+        <span>{d.file[0]}</span>
+      </div>
+
+      <div class="win pr__ai" data-ai>
+        <div class="win__bar">
+          <span class="lights"><i></i><i></i><i></i></span>
+          <span class="win__title">{d.assistant}</span>
+        </div>
+        <div class="pr__log" data-log></div>
+        <div class="pr__input">
+          <span class="ad__ph" data-ph>{d.placeholder}</span>
+          <span class="ad__typed"><span data-input></span><i class="ad__caret"></i></span>
+          <span class="ad__send" data-send>
+            <svg viewBox="0 0 16 16"><path d="M8 13V3.5M3.8 7.6 8 3.4l4.2 4.2"></path></svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="win pr__mw" data-mw>
+        <div class="win__bar">
+          <span class="lights"><i></i><i></i><i></i></span>
+          <span class="win__title">{d.window}</span>
+        </div>
+        <div class="pr__mwbody">
+          <aside class="pr__side">
+            <p class="pr__sh">{d.comingUp}</p>
+            <p class="pr__day">{d.tomorrow}</p>
+            {
+              d.rows.map(([title, when], i) => (
+                <div class:list={['pr__row', i === 0 && 'on']}>
+                  <b>
+                    {title}
+                    {i === 0 && (
+                      <svg class="pr__clip" viewBox="0 0 16 16"><path d="M10.5 4.5 5.6 9.4a1.4 1.4 0 0 0 2 2l5.2-5.2a2.8 2.8 0 0 0-4-4L3.5 7.5a4.2 4.2 0 0 0 6 6l4-4"></path></svg>
+                    )}
+                  </b>
+                  <small>{when}</small>
+                </div>
+              ))
+            }
+          </aside>
+          <article class="pr__doc">
+            <div class="pr__top">
+              <p class="pr__title">{d.title}</p>
+              <span class="pr__join">{d.join}</span>
+            </div>
+            <p class="pr__meta">{d.meta}</p>
+            <div class="pr__ctx" data-ctx>
+              <p class="pr__ch">{d.context}</p>
+              <p class="pr__cl">{d.contextLead}</p>
+              <div class="pr__note" data-note>
+                <span class="pr__noteph" data-noteph>{d.notePlaceholder}</span>
+                <span data-notetext></span>
+              </div>
+              <div class="pr__docs">
+                <div class="pr__docrow" data-brief>
+                  <Fragment set:html={doc} />
+                  <span>{d.brief[0]}</span>
+                  <small>{d.brief[1]}</small>
+                  <i>×</i>
+                </div>
+                <div class="pr__docrow" data-roadmap>
+                  <Fragment set:html={doc} />
+                  <span>{d.file[0]}</span>
+                  <small>{d.file[1]}</small>
+                  <i>×</i>
+                </div>
+              </div>
+              <p class="pr__add"><b>{d.add}</b> {d.orDrag}</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="mcard" data-card>
+        <div class="mcard__head">
+          <b>{d.card}</b>
+          <span class="mcard__clock" data-elapsed>0:00</span>
+        </div>
+        <div class="mcard__bar">
+          <span class="mcard__face on" data-face="live">{d.live}</span>
+          <span class="mcard__face" data-face="notes">{d.mine}</span>
+          <span class="mcard__face" data-face="chat" data-chat-tab>{d.chat}</span>
+          <span class="mcard__sp"></span>
+          <span class="mcard__btn">{d.pause}</span>
+          <span class="mcard__btn mcard__btn--stop">{d.stop}</span>
+        </div>
+        <div class="mcard__body">
+          <div class="mcard__chat" data-live></div>
+          <div class="pr__chat">
+            <p class="pr__reads">
+              <svg class="pr__clip" viewBox="0 0 16 16"><path d="M10.5 4.5 5.6 9.4a1.4 1.4 0 0 0 2 2l5.2-5.2a2.8 2.8 0 0 0-4-4L3.5 7.5a4.2 4.2 0 0 0 6 6l4-4"></path></svg>
+              {d.reads}
+            </p>
+            <div class="pr__msgs" data-msgs></div>
+            <div class="pr__ask">
+              <span class="pr__askph" data-askph>{d.input}</span>
+              <span data-q></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <Dock lang={t.lang} />
+
+      <div class="mpill" data-pill>
+        <i class="pill__dot"></i>
+        <n-fish fit></n-fish>
+      </div>
+
+      <div class="pr__ghost" data-ghost>
+        <svg viewBox="0 0 32 40"><path d="M3 1h19l8 8v28a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="#c9c9cf"></path><path d="M22 1v7a1 1 0 0 0 1 1h7" fill="#ececf1" stroke="#c9c9cf"></path><rect x="5" y="25" width="22" height="9" rx="1.5" fill="#e5484d"></rect></svg>
+      </div>
+
+      <svg class="cursor" data-cursor viewBox="0 0 24 24">
+        <path d="M5 2.5v17.2l4.3-4.1 2.9 6.6 2.7-1.2-2.9-6.5 6-.4z"></path>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<script>
+  import '../../scripts/demos/prepare';
+</script>

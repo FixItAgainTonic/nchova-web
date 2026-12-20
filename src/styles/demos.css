@@ -1998,6 +1998,531 @@
   background: var(--violet-ink);
 }
 
+/* ---------- 06 Context ---------- */
+
+/* The evening before, on the desktop: the assistant's window, then the Meetings window over it. */
+.pr__ai,
+.pr__mw {
+  display: flex;
+  flex-direction: column;
+  transition: opacity 0.45s var(--ease), transform 0.45s var(--ease), filter 0.45s;
+}
+
+.pr .win__bar {
+  flex: none;
+  height: 1.9em;
+  border-bottom: 0.05em solid rgba(0, 0, 0, 0.08);
+}
+
+.pr .win__title {
+  font-size: 0.62em;
+}
+
+.pr .lights {
+  gap: 0.35em;
+}
+
+.pr .lights i {
+  width: 0.56em;
+  height: 0.56em;
+}
+
+.pr__ai {
+  left: 2em;
+  top: 2.4em;
+  width: 23.5em;
+  height: 20.6em;
+}
+
+.pr__ai.back {
+  opacity: 0.6;
+  filter: saturate(0.6);
+  transform: scale(0.97);
+}
+
+.pr__ai.away,
+.pr__mw.away {
+  opacity: 0;
+  transform: scale(0.96);
+}
+
+.pr__log {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45em;
+  padding: 0.75em 0.85em;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.pr__log::-webkit-scrollbar {
+  display: none;
+}
+
+.pr .msg--you {
+  max-width: 85%;
+  padding: 0.45em 0.75em;
+  border-radius: 0.8em 0.8em 0.2em 0.8em;
+  font-size: 0.62em;
+}
+
+.pr .msg--ai {
+  font-size: 0.62em;
+  line-height: 1.45;
+}
+
+.pr .tool {
+  padding: 0.5em 0.8em;
+  border-left-width: 0.25em;
+  border-radius: 0.7em;
+  font-size: 0.48em;
+}
+
+.pr .tool__head {
+  gap: 0.5em;
+}
+
+.pr .tool n-fish {
+  height: 1.15em;
+}
+
+.pr .tool__args {
+  margin: 0.25em 0 0.2em;
+  font-size: 0.92em;
+}
+
+.pr .tool__spin {
+  width: 0.85em;
+  height: 0.85em;
+  border-width: 0.15em;
+}
+
+.pr__input {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0 0.95em 0.95em;
+  padding: 0.5em 0.5em 0.5em 0.9em;
+  border: 0.08em solid var(--rule-strong);
+  border-radius: 0.9em;
+  font-size: 0.62em;
+}
+
+.pr .ad__send {
+  width: 1.9em;
+  height: 1.9em;
+}
+
+.pr .ad__send svg {
+  width: 0.95em;
+}
+
+/* The Meetings window on "Coming up", as MeetingsView draws a meeting to come. */
+.pr__mw {
+  left: 9.5em;
+  top: 3.3em;
+  background: #fbfbfd;
+  width: 29em;
+  height: 20.4em;
+  opacity: 0;
+  transform: translateY(0.8em) scale(0.98);
+}
+
+.pr__mw.show {
+  opacity: 1;
+  transform: none;
+}
+
+.pr__mwbody {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+.pr__side {
+  flex: none;
+  width: 8.2em;
+  margin: 0.35em;
+  padding: 0.5em 0.4em;
+  border-radius: 0.6em;
+  background: rgba(0, 0, 0, 0.045);
+}
+
+.pr__side p {
+  margin: 0;
+}
+
+.pr__sh {
+  padding-left: 0.6em;
+  font-size: 0.5em;
+  font-weight: 600;
+  color: #86868b;
+}
+
+.pr__day {
+  margin-top: 0.9em !important;
+  padding: 0 0 0.35em 0.7em;
+  font-size: 0.45em;
+  color: #a1a1a6;
+}
+
+.pr__row {
+  display: grid;
+  gap: 0.05em;
+  padding: 0.32em 0.45em;
+  border-radius: 0.4em;
+}
+
+.pr__row.on {
+  background: rgba(121, 108, 191, 0.16);
+}
+
+.pr__row b {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+  font-size: 0.55em;
+  font-weight: 600;
+}
+
+.pr__row small {
+  font-size: 0.46em;
+  color: #86868b;
+}
+
+.pr__clip {
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  opacity: 0.6;
+}
+
+.pr__doc {
+  flex: 1;
+  min-width: 0;
+  padding: 0.75em 1em 0.7em 0.7em;
+  overflow: hidden;
+}
+
+.pr__doc p {
+  margin: 0;
+}
+
+.pr__top {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.pr__title {
+  flex: 1;
+  font-size: 0.85em;
+  font-weight: 700;
+}
+
+.pr__join {
+  flex: none;
+  padding: 0.35em 0.85em;
+  border-radius: 999px;
+  font-size: 0.48em;
+  font-weight: 600;
+  color: #fff;
+  background: #796cbf;
+}
+
+.pr__meta {
+  margin: 0.2em 0 0.65em !important;
+  font-size: 0.5em;
+  color: #6e6e73;
+}
+
+.pr__ctx {
+  padding: 0.55em 0.65em 0.6em;
+  border: 0.05em solid rgba(0, 0, 0, 0.07);
+  border-radius: 0.6em;
+  background: #f7f6fb;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.pr__ctx.over {
+  background: #ebe8ff;
+  box-shadow: inset 0 0 0 0.1em #9184d9;
+}
+
+.pr__ch {
+  font-size: 0.6em;
+  font-weight: 600;
+  color: #6e6e73;
+}
+
+.pr__cl {
+  margin: 0.15em 0 0.5em !important;
+  font-size: 0.47em;
+  color: #86868b;
+}
+
+.pr__note {
+  min-height: 2.4em;
+  padding: 0.45em 0.6em;
+  border: 0.05em solid rgba(0, 0, 0, 0.1);
+  border-radius: 0.45em;
+  background: #fff;
+  font-size: 0.52em;
+  transition: box-shadow 0.2s;
+}
+
+.pr__note.focus {
+  box-shadow: 0 0 0 0.22em rgba(145, 132, 217, 0.45);
+}
+
+.pr__noteph {
+  color: #a1a1a6;
+}
+
+.pr__noteph.hide {
+  display: none;
+}
+
+.pr__docs {
+  display: grid;
+  gap: 0.25em;
+  margin: 0.45em 0;
+}
+
+.pr__docrow {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.32em 0.55em;
+  border: 0.05em solid rgba(0, 0, 0, 0.07);
+  border-radius: 0.45em;
+  background: #fff;
+  font-size: 0.52em;
+}
+
+.pr__docrow svg {
+  flex: none;
+  width: 1.1em;
+  height: 1.1em;
+  fill: none;
+  stroke: #86868b;
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+}
+
+.pr__docrow span {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pr__docrow small,
+.pr__docrow i {
+  font-size: 0.9em;
+  font-style: normal;
+  color: #a1a1a6;
+}
+
+.pr__docrow.fresh {
+  animation: fresh 1.6s var(--ease);
+}
+
+@keyframes fresh {
+  0%,
+  35% {
+    background: #e4e0ff;
+  }
+}
+
+.pr__docrow[data-roadmap] {
+  display: none;
+}
+
+.pr__docrow[data-roadmap].in {
+  display: flex;
+  animation: bubble 0.35s var(--ease) both, fresh 1.6s var(--ease);
+}
+
+.pr__add {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  font-size: 0.46em;
+  color: #a1a1a6;
+}
+
+.pr__add b {
+  padding: 0.25em 0.75em;
+  border: 0.08em solid rgba(0, 0, 0, 0.14);
+  border-radius: 0.4em;
+  font-weight: 500;
+  color: #1d1d1f;
+  background: #fff;
+}
+
+/* A PDF on the desktop, top right where macOS puts them, and the copy that follows the pointer when it is dragged. */
+.pr__file {
+  position: absolute;
+  right: 2.1em;
+  top: 2.8em;
+  display: grid;
+  justify-items: center;
+  gap: 0.25em;
+  width: 3.6em;
+  transition: opacity 0.3s;
+}
+
+.pr__file svg,
+.pr__ghost svg {
+  display: block;
+  width: 2em;
+  height: 2.5em;
+  filter: drop-shadow(0 0.1em 0.15em rgba(0, 0, 0, 0.25));
+}
+
+.pr__file span {
+  font-size: 0.48em;
+  font-weight: 500;
+  color: #fff;
+  text-shadow: 0 0.05em 0.25em rgba(20, 14, 60, 0.6);
+}
+
+.pr__ghost {
+  position: absolute;
+  z-index: 4;
+  opacity: 0;
+  translate: -40% -30%;
+  pointer-events: none;
+  transition: left 0.75s var(--ease), top 0.75s var(--ease), opacity 0.2s;
+}
+
+.pr__ghost.show {
+  opacity: 0.8;
+}
+
+/* The next morning, in the call: its window comes up, and only nchova's mark stays in the menu bar. */
+.pr .call {
+  opacity: 0;
+  transition: opacity 0.5s var(--ease);
+}
+
+.pr.incall .call {
+  opacity: 1;
+}
+
+.pr.incall .pr__mbtext {
+  display: none;
+}
+
+/* The pill's Chat face: what it also reads, the conversation, and the field to ask. */
+.pr__chat {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+}
+
+.mcard[data-face='chat'] .pr__chat {
+  display: flex;
+}
+
+.mcard[data-face='chat'] .mcard__chat {
+  display: none;
+}
+
+.pr__reads {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0;
+  padding: 0.7em 1.2em;
+  border-bottom: 0.1em solid rgba(255, 255, 255, 0.08);
+  font-size: 0.48em;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.pr__msgs {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.34em;
+  padding: 0.58em;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.pr__msgs::-webkit-scrollbar {
+  display: none;
+}
+
+.pr__ask {
+  flex: none;
+  display: flex;
+  align-items: center;
+  min-height: 2.3em;
+  margin: 0 0.9em 0.9em;
+  padding: 0.5em 1em;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.55em;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.pr__askph {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.pr__askph.hide {
+  display: none;
+}
+
+.pr__dots {
+  display: inline-block;
+  width: 2em;
+  height: 0.5em;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.7) 40%, transparent 45%) 0 50% / 0.66em 0.5em repeat-x;
+  animation: pulse 1s ease-in-out infinite;
+}
+
+@container (max-width: 560px) {
+  .pr__ai {
+    left: 0.7em;
+    right: 0.7em;
+    width: auto;
+    height: 23em;
+  }
+  .pr__ai.back {
+    opacity: 0;
+  }
+  .pr__mw {
+    left: 0.7em;
+    right: 0.7em;
+    top: 7em;
+    width: auto;
+    height: auto;
+  }
+  .pr__mwbody {
+    flex: none;
+  }
+  .pr__side {
+    display: none;
+  }
+  .pr__doc {
+    padding-left: 1em;
+  }
+  .pr__file {
+    right: 1.1em;
+    top: 2.3em;
+  }
+}
+
 /* ---------- When a film starts over ---------- */
 
 [data-dictation].ending .dd__text,
@@ -2008,6 +2533,7 @@
 [data-notes].ending .nd__chat,
 [data-notes].ending .nd__foot,
 [data-assistant].ending .ad__log,
+[data-prepare].ending .stage__in > :not(.menubar):not(.dock),
 [data-accounts].ending .ia__app,
 [data-accounts].ending .ia__pane {
   opacity: 0;
