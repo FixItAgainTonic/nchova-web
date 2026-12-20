@@ -8,6 +8,65 @@
     <description>Aggiornamenti di nchova</description>
     <language>it</language>
     <item>
+      <title>nchova 1.6.0</title>
+      <pubDate>Sun, 20 Dec 2026 14:44:10 +0000</pubDate>
+      <sparkle:version>593</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="it" sparkle:format="markdown"><![CDATA[- Google Calendar si collega direttamente: in Impostazioni › Meeting colleghi uno o più account Google dal browser e spunti i calendari da leggere, accanto a quelli del Mac. Non serve più aggiungere l'account a macOS. Gratis in ogni piano.
+- I meeting si sincronizzano fra i tuoi Mac anche attraverso Google Drive (Pro): in Impostazioni › Generali › Sincronizzazione scegli iCloud, Google Drive o niente. Su Drive stanno in una cartella nascosta che può leggere solo nchova.
+- Dai del contesto alla chat: i meeting dei prossimi giorni compaiono in «In arrivo» nella finestra Meeting. Scrivi una nota o trascina file PDF, Word o di testo, e la chat li legge durante la call e dopo. Risponde prima da quello che è stato detto, e passa al tuo materiale quando lo chiedi o quando la call non ha la risposta.
+- La pillola del meeting ha una terza faccia, Chat: durante la call chiedi di quello che è stato detto finora. Risponde in breve, come un collega che c'era.
+- Il tuo assistente AI può prepararti un meeting: attraverso l'MCP di nchova, Claude e gli altri assistenti vedono i tuoi meeting dei prossimi sette giorni e aggiungono un brief a uno, che la chat legge durante la call. nchova legge il calendario per loro solo quando lo chiedono.
+- Dopo un aggiornamento, una breve animazione mostra le novità, con un pulsante per provarle; la ritrovi nel menu, in «Novità della 1.6…».
+- Con più meeting nello stesso momento, il menu li mostra tutti, con l'ora di inizio e di fine, e ognuno ha il suo pulsante.
+- «Avvia trascrizione meeting» dal menu fa una registrazione a sé: non prende più titolo e invitati dall'evento in calendario in quel momento.
+- Se macOS cambia identificativo a un calendario che hai scelto (un account tolto e rimesso in Account Internet), nchova lo ritrova per nome; se non può, il menu te lo dice invece di non mostrare nessun meeting.
+- A coperchio chiuso, con le cuffie Bluetooth come ingresso, la dettatura registra dal microfono USB: dalle cuffie si perdeva l'inizio di ogni frase.]]></description>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[- Google Calendar connects directly: in Settings › Meetings, connect one or more Google accounts from your browser and tick the calendars to read, beside the ones on your Mac. You no longer need to add the account to macOS. Free in every plan.
+- Meetings also sync between your Macs through Google Drive (Pro): in Settings › General › Sync, choose iCloud, Google Drive or off. On Drive they live in a hidden folder that only nchova can read.
+- Give the chat some context: the meetings of the next few days show under “Coming up” in the Meetings window. Write a note or drop PDF, Word or text files, and the chat reads them during the call and after it. It answers from what was said first, and turns to your material when you ask or when the call has no answer.
+- The meeting pill has a third face, Chat: during the call, ask about what has been said so far. Answers are short, like a colleague who was there.
+- Your AI assistant can prepare you for a meeting: through nchova’s MCP server, Claude and other assistants see your meetings for the next seven days and add a brief to one, which the chat reads during the call. nchova reads your calendar for them only when they ask.
+- After an update, a short animation shows what’s new, with a button to try each thing; you find it again in the menu, under “What’s New in 1.6…”.
+- With several meetings at the same time, the menu shows them all, with their start and end times, each with its own button.
+- “Start meeting transcription” in the menu makes a recording of its own: it no longer takes the title and guests of whatever event is in your calendar at that moment.
+- If macOS gives a calendar you chose a new identifier (an account removed and added back in Internet Accounts), nchova finds it again by name; if it can’t, the menu tells you instead of showing no meetings.
+- With the lid closed and Bluetooth headphones as input, dictation records from the USB microphone: the headphones lost the start of every sentence.]]></description>
+      <description xml:lang="fr" sparkle:format="markdown"><![CDATA[- Google Agenda se connecte directement : dans Réglages › Réunions, connectez un ou plusieurs comptes Google depuis votre navigateur et cochez les calendriers à lire, à côté de ceux de votre Mac. Plus besoin d’ajouter le compte à macOS. Gratuit dans toutes les offres.
+- Les réunions se synchronisent aussi entre vos Mac via Google Drive (Pro) : dans Réglages › Général › Synchronisation, choisissez iCloud, Google Drive ou rien. Sur Drive, elles sont dans un dossier caché que seul nchova peut lire.
+- Donnez du contexte au chat : les réunions des prochains jours apparaissent sous « À venir » dans la fenêtre Réunions. Écrivez une note ou déposez des fichiers PDF, Word ou texte, et le chat les lit pendant l’appel et après. Il répond d’abord à partir de ce qui a été dit, et se tourne vers vos documents quand vous le demandez ou quand l’appel n’a pas la réponse.
+- La pastille de la réunion a une troisième face, Discussion : pendant l’appel, posez vos questions sur ce qui a été dit jusqu’ici. Les réponses sont brèves, comme celles d’un collègue qui était là.
+- Votre assistant IA peut vous préparer une réunion : via le serveur MCP de nchova, Claude et les autres assistants voient vos réunions des sept prochains jours et ajoutent un brief à l’une d’elles, que le chat lit pendant l’appel. nchova ne lit votre calendrier pour eux que lorsqu’ils le demandent.
+- Après une mise à jour, une courte animation montre les nouveautés, avec un bouton pour les essayer ; vous la retrouvez dans le menu, sous « Nouveautés de la 1.6… ».
+- Avec plusieurs réunions au même moment, le menu les affiche toutes, avec leurs heures de début et de fin, chacune avec son bouton.
+- « Démarrer la transcription de la réunion » dans le menu fait un enregistrement à part : il ne prend plus le titre et les invités de l’événement de votre calendrier à ce moment-là.
+- Si macOS donne un nouvel identifiant à un calendrier que vous avez choisi (un compte retiré puis remis dans Comptes Internet), nchova le retrouve par son nom ; sinon, le menu vous le dit au lieu de n’afficher aucune réunion.
+- Écran rabattu, avec un casque Bluetooth en entrée, la dictée enregistre depuis le micro USB : le casque perdait le début de chaque phrase.]]></description>
+      <description xml:lang="de" sparkle:format="markdown"><![CDATA[- Google Kalender lässt sich direkt verbinden: In Einstellungen › Meetings verbindest du ein oder mehrere Google-Konten über deinen Browser und hakst die Kalender an, die gelesen werden sollen, neben denen auf deinem Mac. Das Konto muss nicht mehr zu macOS hinzugefügt werden. In jedem Plan kostenlos.
+- Meetings synchronisieren sich zwischen deinen Macs jetzt auch über Google Drive (Pro): In Einstellungen › Allgemein › Synchronisierung wählst du iCloud, Google Drive oder nichts. Auf Drive liegen sie in einem versteckten Ordner, den nur nchova lesen kann.
+- Gib dem Chat Kontext: Die Meetings der nächsten Tage stehen unter „Demnächst“ im Meeting-Fenster. Schreib eine Notiz oder zieh PDF-, Word- oder Textdateien hinein, und der Chat liest sie während des Calls und danach. Er antwortet zuerst aus dem Gesagten und greift auf dein Material zurück, wenn du danach fragst oder der Call keine Antwort hat.
+- Die Meeting-Pille hat eine dritte Seite, Chat: Frag während des Calls nach dem, was bisher gesagt wurde. Die Antworten sind kurz, wie von einem Kollegen, der dabei war.
+- Dein KI-Assistent kann dich auf ein Meeting vorbereiten: Über den MCP-Server von nchova sehen Claude und andere Assistenten deine Meetings der nächsten sieben Tage und fügen einem davon ein Briefing hinzu, das der Chat während des Calls liest. nchova liest deinen Kalender für sie nur, wenn sie danach fragen.
+- Nach einem Update zeigt eine kurze Animation, was neu ist, mit einer Taste zum Ausprobieren; du findest sie im Menü wieder, unter „Neu in 1.6 …“.
+- Bei mehreren Meetings zur selben Zeit zeigt das Menü alle, mit Beginn und Ende, jedes mit eigener Taste.
+- „Meeting-Transkription starten“ im Menü macht eine eigene Aufnahme: Sie übernimmt nicht mehr Titel und Gäste des Termins, der gerade im Kalender steht.
+- Wenn macOS einem gewählten Kalender eine neue Kennung gibt (ein Konto in Internetaccounts entfernt und wieder hinzugefügt), findet nchova ihn über den Namen wieder; wenn nicht, sagt es dir das Menü, statt keine Meetings zu zeigen.
+- Bei geschlossenem Deckel und Bluetooth-Kopfhörern als Eingang nimmt die Diktierfunktion über das USB-Mikrofon auf: Die Kopfhörer verloren den Anfang jedes Satzes.]]></description>
+      <description xml:lang="es" sparkle:format="markdown"><![CDATA[- Google Calendar se conecta directamente: en Ajustes › Reuniones, conecta una o más cuentas de Google desde tu navegador y marca los calendarios que quieres leer, junto a los de tu Mac. Ya no hace falta añadir la cuenta a macOS. Gratis en todos los planes.
+- Las reuniones también se sincronizan entre tus Mac a través de Google Drive (Pro): en Ajustes › General › Sincronización, elige iCloud, Google Drive o nada. En Drive están en una carpeta oculta que solo nchova puede leer.
+- Dale contexto al chat: las reuniones de los próximos días aparecen en «Próximas» en la ventana Reuniones. Escribe una nota o arrastra archivos PDF, Word o de texto, y el chat los lee durante la llamada y después. Responde primero con lo que se ha dicho, y recurre a tu material cuando se lo pides o cuando la llamada no tiene la respuesta.
+- La píldora de la reunión tiene una tercera cara, Chat: durante la llamada, pregunta por lo que se ha dicho hasta ahora. Responde breve, como un compañero que estuvo allí.
+- Tu asistente de IA puede prepararte una reunión: a través del servidor MCP de nchova, Claude y otros asistentes ven tus reuniones de los próximos siete días y añaden un brief a una de ellas, que el chat lee durante la llamada. nchova lee tu calendario para ellos solo cuando lo piden.
+- Después de una actualización, una breve animación muestra las novedades, con un botón para probarlas; la encuentras de nuevo en el menú, en «Novedades de la 1.6…».
+- Con varias reuniones a la vez, el menú las muestra todas, con su hora de inicio y de fin, cada una con su botón.
+- «Empezar a transcribir la reunión» en el menú hace una grabación aparte: ya no toma el título ni los invitados del evento que esté en tu calendario en ese momento.
+- Si macOS da un nuevo identificador a un calendario que elegiste (una cuenta quitada y vuelta a añadir en Cuentas de Internet), nchova lo encuentra por su nombre; si no puede, el menú te lo dice en lugar de no mostrar ninguna reunión.
+- Con la tapa cerrada y auriculares Bluetooth como entrada, el dictado graba desde el micrófono USB: los auriculares perdían el principio de cada frase.]]></description>
+      <enclosure url="https://github.com/FixItAgainTonic/nchova-web/releases/download/v1.6.0/Nchova.dmg" length="22931853" type="application/octet-stream" sparkle:edSignature="9MG346RT6+hX6HZGovAJ/ZmYgqq2SoVXmp4cEod9dPMYTvasU3Vsr58/g11cMFMvn9v6FGW/yXgSa5H/iMjLAA=="/>
+    </item>
+    <item>
       <title>nchova 1.5.1</title>
       <pubDate>Fri, 11 Dec 2026 08:52:39 +0000</pubDate>
       <sparkle:version>575</sparkle:version>
