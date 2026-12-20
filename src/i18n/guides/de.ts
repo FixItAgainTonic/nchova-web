@@ -70,7 +70,7 @@ const offline: Guide = {
       p: [
         'Alles, was nchova mit deiner Stimme macht, passiert auf deinem Mac: das Diktieren, die Transkription von Meetings, das Bereinigen von Selbstkorrekturen, die Notizen, wenn Qwen sie schreibt. Nichts davon ruft einen Server auf, also ist es egal, ob du online bist.',
         'Internet brauchst du nur ein paar Mal, und nie für deine Stimme: um die Modelle beim ersten Mal zu laden (Parakeet hat rund 480 MB, einmalig), um Pro zu aktivieren und um nach Updates zu suchen. Danach: WLAN aus, und nicht mehr dran denken.',
-        'Drei Dinge sind von Natur aus online, und nur, wenn du sie wählst: Notizen von deinem eigenen Claude Code oder Codex, für die das Transkript des Meetings an Anthropic oder OpenAI geht; ein Cloud-Assistent wie Claude oder ChatGPT, mit deinen Meetings verbunden, der das Gelesene an sein eigenes Modell schickt; und die Synchronisierung deiner Meetings zwischen deinen Macs über iCloud (Pro).',
+        'Ein paar Dinge sind von Natur aus online, und nur, wenn du sie wählst: Notizen von deinem eigenen Claude Code oder Codex, für die das Transkript des Meetings an Anthropic oder OpenAI geht; ein Cloud-Assistent wie Claude oder ChatGPT, mit deinen Meetings verbunden, der das Gelesene an sein eigenes Modell schickt; der in nchova verbundene Google Kalender, den nchova bei Google liest; und die Synchronisierung deiner Meetings zwischen deinen Macs über iCloud oder Google Drive (Pro).',
       ],
     },
     {
@@ -97,7 +97,7 @@ const offline: Guide = {
       items: [
         ['Funktioniert nchova im Flugzeug?', 'Ja. Diktieren und die Transkription von Meetings laufen auf dem Mac: Sind die Modelle geladen, braucht nchova überhaupt keine Verbindung.'],
         ['Ist das Diktieren offline ungenauer?', 'Es ist dasselbe Diktieren: nchova hat keinen Online-Modus. Das Modell, das im Flugzeug schreibt, ist das, das auch am Schreibtisch schreibt.'],
-        ['Schickt es etwas, sobald ich wieder online bin?', 'Nie deine Stimme. Bist du wieder online, sucht nchova nach Updates und prüft ab und zu deine Pro-Lizenz: Dafür gehen der Lizenzschlüssel und der Name des Macs raus, sonst nichts. Alles Weitere hast du selbst eingeschaltet: Die iCloud-Synchronisierung schickt deine Meetings an deine anderen Macs, und Claude Code oder Codex bekommen, wenn sie deine Notizen schreiben, das Transkript jedes neuen Meetings.'],
+        ['Schickt es etwas, sobald ich wieder online bin?', 'Nie deine Stimme. Bist du wieder online, sucht nchova nach Updates und prüft ab und zu deine Pro-Lizenz: Dafür gehen der Lizenzschlüssel und der Name des Macs raus, sonst nichts. Alles Weitere hast du selbst eingeschaltet: Die Synchronisierung schickt deine Meetings über iCloud oder Google Drive an deine anderen Macs, und Claude Code oder Codex bekommen, wenn sie deine Notizen schreiben, das Transkript jedes neuen Meetings.'],
         ['Gibt es ein Zeitlimit?', 'Zehn Minuten pro Diktat, drei, während ein Meeting transkribiert wird. In den letzten 30 Sekunden zählt die Kapsel rückwärts.'],
         ['Und Meetings, offline?', 'Funktionieren genauso: Ein Meeting am Tisch, der Mac in der Mitte, wird ohne Netz transkribiert, und die Notizen entstehen auf dem Mac.'],
       ],
@@ -275,7 +275,7 @@ const mcp: Guide = {
     },
     {
       kind: 'points',
-      h: 'Die *zehn* Tools',
+      h: 'Die *dreizehn* Tools',
       lead: 'Was der MCP-Server von nchova anbietet. Der Assistent liest ihre Beschreibungen und wählt.',
       items: base.assistants.tools.list.map(([name, what]) => [name, `${what}.`]),
     },
@@ -431,7 +431,7 @@ const wisprFlow: Guide = {
         ['Brauche ich ein Konto?', 'Nein. nchova herunterladen, und es funktioniert. Pro ist ein Lizenzschlüssel, der per E-Mail kommt.'],
         ['Läuft nchova unter Windows oder auf dem iPhone?', 'Nein: Es ist für Macs mit Apple Chip und macOS 26 oder neuer gemacht.'],
         ['Funktioniert es auch in Meetings?', 'Ja, und ohne Bot: nchova bemerkt den Call, transkribiert ihn auf dem Mac, unterscheidet die Stimmen (Pro) und schreibt die Notizen, wenn du auflegst. Sieh dir an, [wie es einen Zoom-Call transkribiert](@transcribe/zoom/).'],
-        ['Was passiert nach der Testphase?', 'nchova bleibt kostenlos: Diktieren, Meetings, Notizen. Pro unterscheidet und benennt die Stimmen, schreibt die besseren Notizen und synchronisiert über iCloud, für 29,99 € einmalig.'],
+        ['Was passiert nach der Testphase?', 'nchova bleibt kostenlos: Diktieren, Meetings, Notizen. Pro unterscheidet und benennt die Stimmen, schreibt die besseren Notizen und synchronisiert zwischen deinen Macs, für 29,99 € einmalig.'],
       ],
     },
   ],
@@ -711,7 +711,7 @@ const granola: Guide = {
         ['Bot im Call', 'Keiner', 'Keiner'],
         ['Wo transkribiert wird', 'In der Cloud: Deepgram, AssemblyAI', 'Auf deinem Mac'],
         ['Wer die Notizen schreibt', 'Cloud-Modelle, unter anderem von OpenAI und Anthropic', 'Qwen auf dem Mac, oder dein eigenes Claude Code oder Codex'],
-        ['Deine Transkripte', 'Auf AWS in den USA gespeichert, bis du sie löschst; automatisches Löschen optional', 'Auf deinem Mac, und in deiner eigenen iCloud, wenn du die Synchronisierung einschaltest'],
+        ['Deine Transkripte', 'Auf AWS in den USA gespeichert, bis du sie löschst; automatisches Löschen optional', 'Auf deinem Mac, und in deiner eigenen iCloud oder deinem eigenen Google Drive, wenn du die Synchronisierung einschaltest'],
         ['Training', 'Anonymisierte Daten werden in Basic und Business standardmäßig genutzt, mit Opt-out', 'Bei uns kommt nichts an, womit man trainieren könnte'],
         ['Wann es startet', 'Es meldet den Call; es startet, wenn du klickst oder die Notiz zum Meeting öffnest', 'Es bemerkt den Call und fragt, oder startet von selbst'],
         ['Wer spricht', '„Me“ und „Them“; auf dem Desktop Namen aus den Teilnehmenden der Call-App', 'Stimme 1, Stimme 2 …, am Klang unter den Eingeladenen benannt (Pro)'],
@@ -761,7 +761,7 @@ const granola: Guide = {
       kind: 'faq',
       h: 'Fragen, *laut gestellt*',
       items: [
-        ['Funktioniert nchova mit Google Kalender und Outlook?', 'Ja, über die Kalender, die dein Mac kennt: Füg den Account nur für seinen Kalender zu macOS hinzu. [So geht’s](@help/calendar/).'],
+        ['Funktioniert nchova mit Google Kalender und Outlook?', 'Ja. Google Kalender verbindest du direkt in nchova, unter Einstellungen › Meetings; Outlook kommt über die Kalender, die dein Mac kennt: Füg den Account nur für seinen Kalender zu macOS hinzu. [So geht’s](@help/calendar/).'],
         ['Kann ich mein eigenes Claude für die Notizen nutzen?', 'Ja, mit Pro: nchova startet dein eigenes Claude Code oder Codex, angemeldet mit deinem Abo, und die Notizen dauern Sekunden. Kein Schlüssel geht durch nchova.'],
         ['Startet es von selbst?', 'Es bemerkt den Call, sobald Zoom, Meet, Teams oder Slack das Mikrofon übernimmt, und fragt. Oder stell **Wenn ein Call beginnt** auf **Automatisch transkribieren**.'],
         ['Kann ich Claude oder ChatGPT nach meinen Meetings fragen?', 'Ja: Der MCP-Server von nchova läuft auf deinem Mac und verbindet sich mit einem Klick. Siehe [Meetings in deinem Assistenten](@mcp/).'],
