@@ -8,6 +8,40 @@
     <description>Aggiornamenti di nchova</description>
     <language>it</language>
     <item>
+      <title>nchova 1.6.1</title>
+      <pubDate>Mon, 21 Dec 2026 19:55:50 +0000</pubDate>
+      <sparkle:version>600</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="it" sparkle:format="markdown"><![CDATA[- Durante la call la chat legge anche quello che le dai: incolla uno screenshot con ⌘V nel campo della domanda, trascina un file sulla chat o aggiungilo con la graffetta. Per un'offerta mostrata in condivisione schermo basta uno screenshot e ⌘V.
+- nchova legge il testo delle immagini (PNG, JPEG, HEIC, screenshot) sul Mac, e ne tiene solo il testo: le immagini vanno bene anche nel riquadro «Contesto» della finestra Meeting.
+- Il contesto dei meeting passa fra i tuoi Mac, con la sincronizzazione su iCloud o su Google Drive: la nota, i documenti e il brief dell'assistente scritti su un Mac li legge la chat anche sull'altro.
+- Il Calendario di Apple si può scollegare: in Impostazioni › Meeting, «Scollega» sulla sua scheda, e nchova smette di leggere i calendari del Mac. Utile se ti basta Google Calendar collegato direttamente.
+- In «Calendari da leggere», togliere la spunta all'ultimo calendario di Apple non li riaccende più tutti.]]></description>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[- During the call, the chat also reads what you give it: paste a screenshot with ⌘V in the question field, drop a file on the chat, or add it with the paperclip. For an offer shown on a shared screen, a screenshot and ⌘V are enough.
+- nchova reads the text of pictures (PNG, JPEG, HEIC, screenshots) on your Mac, and keeps only the text: pictures work in the Meetings window’s “Context” box too.
+- The context of your meetings travels between your Macs, with sync through iCloud or Google Drive: the note, the documents and your assistant’s brief written on one Mac are read by the chat on the other.
+- Apple Calendar can be disconnected: in Settings › Meetings, “Disconnect” on its card, and nchova stops reading your Mac’s calendars. Useful when Google Calendar connected directly is all you need.
+- In “Calendars to read”, unticking the last Apple calendar no longer turns them all back on.]]></description>
+      <description xml:lang="fr" sparkle:format="markdown"><![CDATA[- Pendant l’appel, le chat lit aussi ce que vous lui donnez : collez une capture d’écran avec ⌘V dans le champ de la question, déposez un fichier sur le chat ou ajoutez-le avec le trombone. Pour une offre montrée en partage d’écran, une capture et ⌘V suffisent.
+- nchova lit le texte des images (PNG, JPEG, HEIC, captures d’écran) sur votre Mac, et n’en garde que le texte : les images fonctionnent aussi dans le cadre « Contexte » de la fenêtre Réunions.
+- Le contexte de vos réunions passe d’un Mac à l’autre, avec la synchronisation via iCloud ou Google Drive : la note, les documents et le brief de votre assistant écrits sur un Mac, le chat les lit aussi sur l’autre.
+- Calendrier Apple peut être déconnecté : dans Réglages › Réunions, « Déconnecter » sur sa carte, et nchova cesse de lire les calendriers du Mac. Pratique si Google Agenda connecté directement vous suffit.
+- Dans « Calendriers à lire », décocher le dernier calendrier Apple ne les recoche plus tous.]]></description>
+      <description xml:lang="de" sparkle:format="markdown"><![CDATA[- Während des Calls liest der Chat auch, was du ihm gibst: Füg mit ⌘V ein Bildschirmfoto ins Fragefeld ein, zieh eine Datei auf den Chat oder füg sie mit der Büroklammer hinzu. Für ein Angebot, das per Bildschirmfreigabe gezeigt wird, reichen ein Bildschirmfoto und ⌘V.
+- nchova liest den Text von Bildern (PNG, JPEG, HEIC, Bildschirmfotos) auf deinem Mac und behält nur den Text: Bilder gehen auch im Feld „Kontext“ des Meetings-Fensters.
+- Der Kontext deiner Meetings wandert zwischen deinen Macs, mit der Synchronisierung über iCloud oder Google Drive: Notiz, Dokumente und das Briefing deines Assistenten, auf einem Mac geschrieben, liest der Chat auch auf dem anderen.
+- Apple Kalender lässt sich trennen: In Einstellungen › Meetings auf seiner Karte „Trennen“, und nchova liest die Kalender des Macs nicht mehr. Praktisch, wenn dir der direkt verbundene Google Kalender reicht.
+- Unter „Zu lesende Kalender“ schaltet das Abwählen des letzten Apple-Kalenders nicht mehr alle wieder ein.]]></description>
+      <description xml:lang="es" sparkle:format="markdown"><![CDATA[- Durante la llamada, el chat también lee lo que le das: pega una captura de pantalla con ⌘V en el campo de la pregunta, suelta un archivo sobre el chat o añádelo con el clip. Para una oferta mostrada al compartir pantalla, basta una captura y ⌘V.
+- nchova lee el texto de las imágenes (PNG, JPEG, HEIC, capturas de pantalla) en tu Mac, y solo guarda el texto: las imágenes también sirven en el recuadro «Contexto» de la ventana Reuniones.
+- El contexto de tus reuniones pasa de un Mac a otro, con la sincronización por iCloud o Google Drive: la nota, los documentos y el resumen previo de tu asistente escritos en un Mac, el chat los lee también en el otro.
+- El Calendario de Apple se puede desconectar: en Ajustes › Reuniones, «Desconectar» en su tarjeta, y nchova deja de leer los calendarios del Mac. Útil si te basta con Google Calendar conectado directamente.
+- En «Calendarios que leer», quitar la marca al último calendario de Apple ya no los vuelve a marcar todos.]]></description>
+      <enclosure url="https://github.com/FixItAgainTonic/nchova-web/releases/download/v1.6.1/Nchova.dmg" length="23163789" type="application/octet-stream" sparkle:edSignature="eFZ+wTiOabJf4Xry8xpqLEOsIYNOoOICV/DHhHVzuwYmhPI/+p6hysKw1kyIplh7w3kVhz/JU2lQq0CmlKvYAA=="/>
+    </item>
+    <item>
       <title>nchova 1.6.0</title>
       <pubDate>Sun, 20 Dec 2026 14:44:10 +0000</pubDate>
       <sparkle:version>593</sparkle:version>
